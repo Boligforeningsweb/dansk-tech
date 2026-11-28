@@ -1,5 +1,11 @@
 [
   {
+    "name": "ReQruiting.com",
+    "url": "https://www.reqruiting.com",
+    "description": "Dansk HR- og rekrutteringssystem til små og mellemstore virksomheder. Samler jobopslag, kandidater, digital signatur, onboarding, medarbejderdata, tidsregistrering, MUS og whistleblowerordning i ét system med åbne priser og en gratis version.",
+    "alternatives": ["Teamtailor", "Workable", "Greenhouse", "Personio", "BambooHR"]
+  },
+  {
     "name": "Oplema",
     "url": "https://oplema.com",
     "description": "AI-native data workflows og dashboards. Forbered data, byg dashboards og del dem i browseren, gratis lokalt.",
