@@ -1677,6 +1677,17 @@
     "image": "images/nobly.png"
   },
   {
+    "name": "Tjekr.dk",
+    "url": "https://tjekr.dk",
+    "description": "Tjekr måler oppetid og svartider for hjemmesider, API’er og servere. Teams får besked ved nedbrud eller udeblevne cronjobs og kan dele driftsstatus på en offentlig statusside.",
+    "alternatives": [
+      "UptimeRobot",
+      "Pingdom",
+      "Oh Dear"
+    ],
+    "image": "images/tjekr.svg"
+  },
+  {
     "name": "ID-Truster",
     "url": "https://idtruster.com",
     "description": "Som MitID-tjekket, bare for Teams-møder, telefon og tekstbeskeder. Digital signatur og kryptering i stedet for AI-gæt.",
