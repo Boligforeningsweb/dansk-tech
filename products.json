@@ -1780,5 +1780,13 @@
     "description": "Som MitID-tjekket, bare for Teams-møder, telefon og tekstbeskeder. Digital signatur og kryptering i stedet for AI-gæt.",
     "alternatives": ["Truecaller for Business", "Hiya Branded Call", "Numeracle"],
     "image": "images/idtruster.png"
+  },
+  {
+    "name": "NovoOne",
+    "url": "https://novoone.novodan.eu/",
+    "description": "Mac-app fra Novodan ApS i Aalborg til transskription og liveoversættelse af møder uden en bot i opkaldet. Appen samler mødenoter, beslutninger og opgaver og understøtter diktering.",
+    "alternatives": [
+      "Otter.ai"
+    ]
   }
 ]
