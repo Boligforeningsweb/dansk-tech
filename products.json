@@ -1786,7 +1786,12 @@
     "url": "https://novoone.novodan.eu/",
     "description": "Mac-app fra Novodan ApS i Aalborg til transskription og liveoversættelse af møder uden en bot i opkaldet. Appen samler mødenoter, beslutninger og opgaver og understøtter diktering.",
     "alternatives": [
-      "Otter.ai"
-    ]
+      "Otter.ai",
+      "Granola",
+      "Wispr Flow",
+      "Fireflies.ai",
+      "Fathom"
+    ],
+    "image": "images/novoone.png"
   }
 ]
