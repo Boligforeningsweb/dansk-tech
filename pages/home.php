@@ -229,7 +229,7 @@ partial('head', [
         <p class="mt-6 text-lg/8 text-gray-600 dark:text-gray-400">
           <?php echo e(t('Er du selv udvikler og kender lige præcis dét stykke software fra Danmark som mangler på listen? Så kan du sende os en pull request og foreslå til listen af produkter fra eksterne bidragydere. Herunder kan se de')); ?> <b><?php echo count($contributors); ?> <?php echo e(t('bidragsydere')); ?></b> <?php echo e(t('der har budt ind med forslag indtil videre. Det er hhv.')); ?> <a href="https://github.com/BoMoellerDK" class="underline">Bo Møller</a> <?php echo e(t('og')); ?> <a href="https://github.com/jonasdev" class="underline">Jonas Kaas Kristensen</a> <?php echo e(t('der styrer repo\'et.')); ?>
         </p>
-        <div id="contributors" class="mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
+        <div id="contributors" class="mt-10 flex flex-wrap items-center justify-center gap-x-2 gap-y-2">
           <?php foreach ($contributors as $contributor): ?>
           <a href="<?php echo e($contributor['url']); ?>" target="_blank" rel="noopener noreferrer"><img src="<?php echo e(contributor_avatar_url($contributor, 48)); ?>" alt="<?php echo e($contributor['login']); ?>" width="48" height="48" loading="lazy" decoding="async" class="rounded-full object-cover outline-1 -outline-offset-1 outline-black/5 dark:outline-white/10"></a>
           <?php endforeach; ?>
