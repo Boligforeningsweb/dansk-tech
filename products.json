@@ -1,4 +1,15 @@
 [
+ {
+    "name": "BeClevr",
+    "url": "https://beclevr.dk",
+    "description": "Dansk privatøkonomisk platform med automatisk banksynkronisering, budgettering, kategorisering af bankposteringer, abonnementsoverblik og opsparingsmål.",
+    "alternatives": [
+      "YNAB",
+      "Wallet by BudgetBakers",
+      "Monarch Money",
+      "MoneyWiz"
+    ]
+  },
   {
     "name": "ReQruiting.com",
     "url": "https://www.reqruiting.com",
