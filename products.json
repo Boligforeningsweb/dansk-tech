@@ -1804,5 +1804,14 @@
       "Fathom"
     ],
     "image": "images/novoone.png"
+  },
+  {
+    "name": "Monoplan",
+    "url": "https://monoplan.dk",
+    "description": "Dansk vagtplansystem med vagtplan, teamchat, medarbejderstyring og løn samlet i ét system.",
+    "alternatives": [
+      "Quinyx",
+      "Shiftbase"
+    ]
   }
 ]
