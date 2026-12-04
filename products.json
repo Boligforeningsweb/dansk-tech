@@ -1799,10 +1799,6 @@
     "url": "https://monoplan.dk",
     "description": "Dansk vagtplansystem med vagtplan, teamchat, medarbejderstyring og løn samlet i ét system.",
     "alternatives": [
-      "Smartplan",
-      "Planday",
-      "Workfeed",
-      "Tamigo",
       "Quinyx",
       "Shiftbase"
     ]
