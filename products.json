@@ -1813,5 +1813,30 @@
       "Quinyx",
       "Shiftbase"
     ]
+  },
+  {
+    "name": "Tjaz.com",
+    "url": "https://tjaz.com",
+    "description": "Quizværktøj, hvor AI laver en quiz ud fra en beskrivelse på 161 sprog. Quizzen spilles i 2D, som 3D-spil eller sammen på storskærm med svar fra mobilen, kan sendes i Slack, og der kan laves afstemninger og ordskyer – i skolen, til møder og til fester.",
+    "alternatives": [
+      "Kahoot!",
+      "Mentimeter",
+      "Slido",
+      "Wayground",
+      "Quizlet"
+    ]
+  },
+  {
+    "name": "Planetplus.dk",
+    "url": "https://planetplus.dk",
+    "description": "Gratis matematikplanet for 1.–6. klasse: en 3D-verden med 23 matematikspil, hvor opgaverne tilpasser sig barnets niveau, og over 400 byer med dyr og folkeeventyr fra hele verden. Et roligt spil på dansk uden tidtagning, lootboxes, streaks, chat eller brugergenereret indhold.",
+    "alternatives": [
+      "Prodigy Math",
+      "DragonBox",
+      "Matific",
+      "Mathletics",
+      "ST Math"
+    ],
+    "image": "images/planetplus.png"
   }
 ]
