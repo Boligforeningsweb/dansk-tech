@@ -11,76 +11,17 @@ function language_tag($language = null) {
   return ($language ?? locale()) === 'en' ? 'en-GB' : 'da-DK';
 }
 
-const LANGUAGE_COOKIE = 'dts_language';
-
-function browser_language($header) {
-  $best = 'da';
-  $bestWeight = 0;
-  foreach (explode(',', $header) as $entry) {
-    $parts = array_map('trim', explode(';', $entry));
-    if (!preg_match('/^(da|en)(?:-[a-z0-9]{1,8})*$/i', $parts[0], $match)) {
-      continue;
-    }
-    $weight = 1;
-    foreach (array_slice($parts, 1) as $parameter) {
-      if (preg_match('/^q=/i', $parameter)) {
-        $weight = preg_match('/^q=(0(?:\.\d{0,3})?|1(?:\.0{0,3})?)$/i', $parameter, $quality) ? (float) $quality[1] : 0;
-      }
-    }
-    if ($weight > $bestWeight) {
-      $best = strtolower($match[1]);
-      $bestWeight = $weight;
-    }
-  }
-  return $best;
-}
-
-function preferred_language() {
-  $saved = $_COOKIE[LANGUAGE_COOKIE] ?? null;
-  return in_array($saved, ['da', 'en'], true) ? $saved : browser_language($_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '');
-}
-
-function is_crawler() {
-  return (bool) preg_match('/bot|crawler|spider|slurp|facebookexternalhit|whatsapp/i', $_SERVER['HTTP_USER_AGENT'] ?? '');
-}
-
-function remember_language($language) {
-  if (is_crawler() || ($_COOKIE[LANGUAGE_COOKIE] ?? null) === $language) {
+// Keep old shared language links working and consolidate them on the clean URL.
+function redirect_legacy_language() {
+  if (!array_key_exists('site_language', $_GET)) {
     return;
   }
-  setcookie(LANGUAGE_COOKIE, $language, [
-    'expires' => time() + 31536000,
-    'path' => '/',
-    'secure' => (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['SERVER_PORT'] ?? '') == 443),
-    'httponly' => true,
-    'samesite' => 'Lax',
-  ]);
-  header('Cache-Control: private, no-store');
-  $_COOKIE[LANGUAGE_COOKIE] = $language;
-}
-
-function handle_language_preference($path) {
+  $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
   $selected = query_value('site_language');
-  if (in_array($selected, ['da', 'en'], true)) {
-    remember_language($selected);
-    $target = locale_path($path, $selected);
-    if ($target !== $path) {
-      header('Cache-Control: private, no-store');
-      redirect($target . '?' . http_build_query($_GET), 302);
-    }
-    // Keep an explicit choice usable even when cookies or JavaScript are disabled.
-    // JavaScript removes this preference marker from the visible URL after loading.
-    unset($_GET['site_language']);
-    return;
-  }
-  if ($path === '/') {
-    header('Vary: Cookie, Accept-Language');
-    header('Cache-Control: private, no-store');
-    if (!is_crawler() && preferred_language() === 'en') {
-      $query = $_SERVER['QUERY_STRING'] ?? '';
-      redirect('/en' . ($query !== '' ? '?' . $query : ''), 302);
-    }
-  }
+  unset($_GET['site_language']);
+  $query = http_build_query($_GET);
+  $language = in_array($selected, ['da', 'en'], true) ? $selected : locale();
+  redirect(locale_path($path, $language) . ($query === '' ? '' : '?' . $query));
 }
 
 function t($message, array $parameters = []) {
@@ -125,7 +66,8 @@ function locale_url($path = '/', $language = null) {
 
 function switch_language_url($language) {
   $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
-  return locale_path($path, $language) . '?' . http_build_query(array_merge($_GET, ['site_language' => $language]));
+  $query = http_build_query(array_diff_key($_GET, ['site_language' => true]));
+  return locale_path($path, $language) . ($query === '' ? '' : '?' . $query);
 }
 
 // Translation files stay separate from the community-maintained product list.

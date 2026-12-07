@@ -22,9 +22,9 @@ Produkterne kan hente et badge på `/badge` (fx "Dansk alternativ til Stripe"), 
 
 Sitet findes på dansk på de eksisterende adresser og på engelsk under `/en`, `/en/alternatives` og `/en/badge`. Sprogvælgeren bevarer den aktuelle side, query-parametre og sektion. Begge sprog bruger de samme PHP-skabeloner og kildedata. Canonical, hreflang, sociale metadata, JSON-LD og sitemap omfatter begge sprog. Hvert sprog har sit eget delingsbillede og app-manifest (`site.webmanifest` / `site-en.webmanifest`), så en gemt webapp åbner forsiden på det valgte sprog.
 
-På `/` vælges sprog i rækkefølgen: gyldig `dts_language`-cookie → browserens prioriterede dansk/engelsk i `Accept-Language` → dansk. Cookien gemmer sproget på senest besøgte side i ét år (HttpOnly, SameSite=Lax og Secure ved HTTPS). Sprogvælgeren markerer et udtrykkeligt valg med `site_language`, så dansk også kan vælges fra en engelsk browser uden redirect-loop, hvis cookies er blokeret. JavaScript fjerner markøren fra adresselinjen; valget virker også uden JavaScript. Direkte links til danske og engelske undersider respekteres og opdaterer præferencen. Kendte crawlere omdirigeres ikke ud fra browsersprog og får ingen præferencecookie. HTML er `private, no-store`, og den forhandlede forside har `Vary: Cookie, Accept-Language`; SVG'er og sitemap ændrer ikke sprogpræferencen.
+Sproget følger URL'en. Den danske forside ligger på `/`, og den engelske på `/en`. Sprogvælgeren linker direkte til den tilsvarende side. Gamle links med `site_language` viderestilles permanent til den valgte sprogside med de øvrige query-parametre bevaret.
 
-Søgning bevares ved sprogskift som `q` i URL'en. Systemets lyse/mørke tema følges automatisk; temaknappen gemmer et manuelt valg i `localStorage` under `dts-theme`. Uden adgang til storage fungerer systemtemaet og knappen stadig. Produktkort bruger et eksisterende billede fra `images/`, derefter favicon og til sidst produktets initial, hvis billederne fejler.
+Søgning bevares ved sprogskift som `q` i URL'en. Systemets lyse/mørke tema følges automatisk; temaknappen gemmer et manuelt valg i `localStorage` under `dts-theme`. Uden adgang til storage fungerer systemtemaet og knappen stadig. Produktkort bruger et eksisterende billede fra `images/`, derefter favicon og til sidst produktets initial, hvis billederne fejler. Til store logoer kan du lægge en WebP-version på højst 64 × 64 px i `images/product-logos/` med samme filnavn og `.webp` som ekstra endelse, fx `alunta.png.webp`. Opdatér den sammen med originalen.
 
 Badgesiden har et selvstændigt valg af badgesprog (`?sprog=da` eller `?sprog=en`), så man også kan hente engelske badges fra den danske side. De danske SVG- og embedadresser er bevaret. Engelske SVG'er serveres under `/en/badge/…` og linker til den engelske side. De korte badges har teksten “Dansk tech” og “Nordic tech” og kan kopieres direkte fra badgesiden uden produktvalg. De konkrete alternativbadges har “Dansk alternativ til …” og “European alternative to …”; støttebadgene har “Vi støtter dansk tech” og “We support Nordic tech”. Begge sprog tilbyder kompakt/stort og lyst/mørkt udseende samt HTML og Markdown.
 
@@ -36,7 +36,7 @@ README bruger stabile `bidrag`- og `kriterier`-ankre og bevarer de tidligere bid
 
 En manglende eller forældet engelsk produktbeskrivelse vises med `lang="da"` og en synlig engelsk forklaring. JSON-LD markerer også kildesproget. Kør `php tools/check-localization.php --strict-translations` før udgivelse for at kræve komplette, aktuelle produktoversættelser. Den almindelige kontrol tillader fortsat community-bidrag med en advarsel, indtil vedligeholderne har oversat teksten.
 
-Sprogprioritering, HTTP-redirects, cookie-attributter og crawler-/asset-adfærd testes med `php tools/check-language-preferences.php`. Browserregressioner tester sprogvalg, søgestatus, tema, billedfallback, gentagen kopiering, layouts med normal/200 % skrift og Axe på begge sprog og i begge temaer. Node bruges kun til tests; selve sitet kræver stadig kun PHP:
+Faste sprog-URL’er, permanente redirects for gamle sproglinks og crawler-/asset-adfærd testes med `php tools/check-language-preferences.php`. Browserregressioner tester sprogvalg, søgestatus, tema, billedfallback, gentagen kopiering, layouts med normal/200 % skrift og Axe på begge sprog og i begge temaer. Node bruges kun til tests; selve sitet kræver stadig kun PHP:
 
 ```bash
 npm ci --prefix tools/browser
@@ -46,6 +46,8 @@ npm test --prefix tools/browser
 ```
 
 Testen starter og stopper sin egen PHP-server med isoleret cache og erstatter eksterne billedtjenester. `DTS_CHROME_PATH` kan pege på en lokal Chrome-installation. GitHub Actions kører browserkontrollen i Chromium.
+
+Redaktionelle sammenligninger og kilder for udvalgte sider vedligeholdes på begge sprog i `data/alternative-editorial.json`, med sidens slug som nøgle.
 
 Hvert udenlandsk produkt i `alternatives` får automatisk sin egen side på `/alternativer/{navn}` (fx `/alternativer/stripe`), og `/alternativer` viser dem alle A–Å. Alle eksisterende alternativsider tillader indeksering og kommer i `/sitemap.xml`, også sider med ét dansk produkt. Google afgør selv, hvilke sider der faktisk indekseres.
 

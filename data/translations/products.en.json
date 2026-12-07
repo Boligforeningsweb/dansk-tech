@@ -562,5 +562,125 @@
   "https://lynkig.dk": {
     "description": "Danish search and product recommendations for online stores, with a WooCommerce plugin. Understands compound words, Danish characters and spelling mistakes, with fixed monthly pricing.",
     "sourceHash": "95b652ede702c6466c9305c9fa67ce9bc6c89dd1d546bcbd76d4938884a60d20"
+  },
+  "https://beclevr.dk": {
+    "description": "Danish personal finance platform with automatic bank syncing, budgets, transaction categorisation, a subscription overview and savings goals.",
+    "sourceHash": "a8a7322d8ed02819b839ed27d0a54ce35fb8dc65209ae5c72c1147320c094855"
+  },
+  "https://www.reqruiting.com": {
+    "description": "Danish HR and recruitment software for small and medium-sized businesses. Covers job postings, applicants, digital signatures, onboarding, employee records, time tracking, performance reviews and whistleblowing. Pricing is public and a free version is available.",
+    "sourceHash": "475176aa5e5def8ca34b4002bf147958f9dab1b2e2a8a7a3b9d7af369b2ee8db"
+  },
+  "https://oplema.com": {
+    "description": "AI-native data workflows and dashboards. Prepare, build and share data views in the browser, with free local use.",
+    "sourceHash": "5bbda41f7e32b3c7bdcce2231d2c87ce89739c919e796774aa3aeb46a3952c27"
+  },
+  "https://moralab.ai": {
+    "description": "AI-powered SEO and content platform for online stores. Combines AI-generated product copy with SEO analysis and ongoing optimisation to help improve product pages and organic visibility.",
+    "sourceHash": "2e83a3426dc6092b509c8b9921647393a58ca8c282379980c4030f8bb9a33c77"
+  },
+  "https://www.domaenehajen.dk": {
+    "description": "Danish domain registrar focused on cybersecurity and low prices. Buy domains separately from hosting and other services. The company develops its own platform and uses European subcontractors.",
+    "sourceHash": "2cd627081e236ab68c19f9adfa94ac70fa165028cf43c77fb83c1d3d00cccee5"
+  },
+  "https://seculyze.com": {
+    "description": "AI-powered security operations software that uses machine learning to reduce false positives, improve detection coverage and optimise SIEM costs. AI agents suggest and carry out actions.",
+    "sourceHash": "d2d21085c47b5740df558c877d293b77038f285d5419bca99c7a3e5a1b9c7544"
+  },
+  "https://colibo.com": {
+    "description": "Danish intranet and employee app for office and frontline staff. Developed in Aarhus, with ISO 27001 certification, Danish hosting or on-premises deployment, and Microsoft 365 integration.",
+    "sourceHash": "00dab1da16a3ffb78009e8da33d89f491cb5424c6d1523419abcb836e27146e0"
+  },
+  "https://www.simply.com/": {
+    "description": "Domains, DNS, email and web hosting from the Danish provider Simply.com, part of team.blue.",
+    "sourceHash": "4feb8b29da574b1884355d9b075db43bed398029bdb0495b376fa3ba4a505e2c"
+  },
+  "https://rivaler.io": {
+    "description": "Competitor monitoring that brings competitors’ ads, newsletters and website changes together. Automatically groups activity into campaigns and topics for marketing and ecommerce teams.",
+    "sourceHash": "c74605daf8e264c444ac92c5a3f2b0027872e7f7d5cf87140abd17b0937ebd6d"
+  },
+  "https://koral.nu": {
+    "description": "Visual AI for online stores and real estate agents, with image search, similar product suggestions, shop-the-look recommendations, bundles and virtual try-on. Integrates using a script tag or an API.",
+    "sourceHash": "15c98c3cdfaf0d3e378c734392f9f745c20255255e4918d9f1aaf8cb4036eb76"
+  },
+  "https://workswith.ai": {
+    "description": "AI integration and productivity platform with a shared environment for employees to build AI solutions and for businesses to oversee how those solutions are used.",
+    "sourceHash": "6a7bf94bb62ffe12224aebd4a33fbac9e1773e1e44c16f0fe79e1a26f629bf46"
+  },
+  "https://doczoid.io": {
+    "description": "Diagramming and documentation with reusable shapes. Connect a repository with read-only access to generate and update documentation and diagrams on every push. Includes live cursors, comments and version history, and works with Claude Code and Cursor.",
+    "sourceHash": "98c9bfdd1aa174af7b8c02b6261e5934cbcd7e4e76dc9ef33cb4a1492bd897fe"
+  },
+  "https://www.nobly.dk/produkter/insight": {
+    "description": "Danish document management, case management and workflow automation platform for regulated organisations. Includes AI search, summaries, archive chat, personal data anonymisation and a REST API.",
+    "sourceHash": "f77f0b60bd8afe50ebe13a7cff7d859499c6a222002e6b6c78eac1ff82f6b716"
+  },
+  "https://tjekr.dk": {
+    "description": "Monitors uptime and response times for websites, APIs and servers. Sends alerts for outages and missed cron jobs, and lets teams share a public status page.",
+    "sourceHash": "721848346ebaa4a86840ce7dc4e6164e8e3b299ee6d80dfbd4c687873a416e66"
+  },
+  "https://lexbot.dk": {
+    "description": "Danish legal AI chat that answers questions about Danish law using links to current legislation on Retsinformation. Includes a free glossary and works with Claude Code and ChatGPT via MCP.",
+    "sourceHash": "af2d5564d5039ef83a7e01b0bb9f72637afd61a50531ce16d54fce841573d9f1"
+  },
+  "https://tedbid.com": {
+    "description": "AI assistant for public tenders and requests for proposals. Finds requirements with source references, helps assess whether to bid, drafts responses, reuses past answers and reviews submissions.",
+    "sourceHash": "de90dacbd24a7219856323a4b360b559cd9e4e5890bf8456f74e55dc847bbba4"
+  },
+  "https://meetnotes.io": {
+    "description": "Danish AI meeting notes for Teams, Zoom and Google Meet that record from the browser without a meeting bot. Captures summaries, decisions and tasks with owners and deadlines. The database and recordings are stored in the EU.",
+    "sourceHash": "5a48001ce7854266bc254f3f40c019699b26aeaab9f1aab16f213a8013e3644d"
+  },
+  "https://qworker.ai": {
+    "description": "AI assistant for consultants and small teams that turns emails, meetings and tasks into a daily plan. Its AI models and data are in the EU. Works with Claude Code and ChatGPT via MCP.",
+    "sourceHash": "a2d751275f878aef89f49a121ded67e84d984ae50681c94bf6ad34138cd36f32"
+  },
+  "https://memoryraven.com": {
+    "description": "A memory layer for AI assistants. A Windows app records recent work context so tools such as Claude Code, Cursor and ChatGPT can answer questions about what you were working on.",
+    "sourceHash": "5df2eff2cf13bc06d99055fc5222542b99af3bf828083294f3a74e8899d33f50"
+  },
+  "https://aiwritercheck.com": {
+    "description": "AI text detector that estimates whether text was written by AI and shows the language patterns behind its assessment. Includes a humaniser, supports ten languages and offers prepaid credits.",
+    "sourceHash": "5f6b1a3e807f572151550eda989c9883f1b642a065c7ad61a34f9afa49402dbb"
+  },
+  "https://auto-seo.org": {
+    "description": "SEO and AI visibility service for WordPress sites. Scans daily, prioritises fixes and makes changes after approval. Also works with Claude Code, ChatGPT and QWorker via MCP.",
+    "sourceHash": "a027fae3de9d17fb9a2639009f1844cb620fe766f2f6af341e081cf452816a98"
+  },
+  "https://doclex.org": {
+    "description": "Danish legal document templates for employment contracts, NDAs, data processing agreements and leases. Answer guided questions and download the generated document as Word and PDF files.",
+    "sourceHash": "eb191ff8132fb3c435ec632c1390f63bfef0e15934c93f5fb7859812706871b5"
+  },
+  "https://biascleaner.com": {
+    "description": "Reviews job advertisements and CVs for bias. Suggests neutral phrasing, hides personal information in CVs and explains each proposed change for HR teams, recruiters and agencies.",
+    "sourceHash": "88a02a01667f691a0a11ce0713fb94489a9a2030990ba1b937ea6bd41145f2f5"
+  },
+  "https://idtruster.com": {
+    "description": "Identity checks for Teams meetings, phone calls and text messages using digital signatures and encryption.",
+    "sourceHash": "aa7eb1a995376db99128e22b0bd713f23a779b10f462b199c6567d25099e6ec2"
+  },
+  "https://novoone.novodan.eu/": {
+    "description": "A Mac app from Novodan ApS in Aalborg for meeting transcription and live translation without a bot joining the call. Collects notes, decisions and tasks and supports dictation.",
+    "sourceHash": "3c50091be8068d95036ed25660429c2a20d7fe8963f7fc3fcab08270aa95a8a3"
+  },
+  "https://monoplan.dk": {
+    "description": "Danish shift planning system that brings scheduling, team chat, staff management and payroll together.",
+    "sourceHash": "7869d4a18f22e7034b714f229de96d2286e7514031984e85c9c640e1bfb6c73c"
+  },
+  "https://tjaz.com": {
+    "description": "AI quiz maker that generates quizzes from descriptions in 161 languages. Play in 2D, in 3D or together on a shared screen with phone input. Supports Slack sharing, polls and word clouds for lessons, meetings and events.",
+    "sourceHash": "7d93a7bf985e38b5218e3317dd4a8038beb609c166c882cc0773f28471813adc"
+  },
+  "https://planetplus.dk": {
+    "description": "Free maths platform for grades 1–6, with a 3D world, 23 games that adapt to each child’s level, and more than 400 towns with folk tales. Includes no timers, loot boxes, chat or user-generated content.",
+    "sourceHash": "de99f3cb40420f96f39dcd8a4150c191ed4e827a167672683c8fcdb1cccd5f14"
+  },
+  "https://www.cleanstat.dk/": {
+    "description": "Danish web analytics for unique visits, page views and browser breakdowns, with Excel exports.",
+    "sourceHash": "498c46e019ba372c6aa038c7f83985930848bab23a7e423ec0e555ff67c04da9"
+  },
+  "https://privacystats.com/": {
+    "description": "Web analytics from a Copenhagen provider, with traffic sources, custom events and UTM campaign tracking.",
+    "sourceHash": "2bf79481b1c92afed85481b96af9f8072d2c73a5054842fc73c571996573e3c0"
   }
 }

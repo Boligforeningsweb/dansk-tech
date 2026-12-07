@@ -61,6 +61,9 @@ function check_page($page, $path, array $vars = []) {
     && $xpath->evaluate('string(//meta[@property="og:image:height"]/@content)') === '630', "$path: forkerte billedmetadata.");
   $manifestFile = $language === 'en' ? 'site-en.webmanifest' : 'site.webmanifest';
   check($xpath->evaluate('string(//link[@rel="manifest"]/@href)') === '/' . $manifestFile, "$path: forkert manifest-sprog.");
+  foreach ($xpath->query('//a[@data-language-link and @hreflang]') as $link) {
+    check($link->getAttribute('href') === locale_path($path, $link->getAttribute('hreflang')), "$path: sprogvælgeren linker ikke til den rene sprog-URL.");
+  }
   check($xpath->query('//nav[contains(@class,"language-switcher") and @aria-label]//a[@aria-current="true"]')->length === 1, "$path: sprogvælgeren mangler valgt sprog.");
   foreach ($xpath->query('//a[starts-with(@href,"/") and not(@data-language-link)]/@href') as $href) {
     check(locale_path($href->nodeValue, $language) === $href->nodeValue, "$path: link skifter utilsigtet sprog: $href->nodeValue");
@@ -217,7 +220,7 @@ foreach (['da', 'en'] as $pageLanguage) {
 // Language switching preserves selections and cannot create an external redirect.
 $_SERVER['REQUEST_URI'] = '/en/badge';
 $_GET = ['produkt' => 'alunta-com', 'badge' => BADGE_GENERIC, 'sprog' => 'en'];
-check(switch_language_url('da') === '/badge?' . http_build_query(array_merge($_GET, ['site_language' => 'da'])), 'Sprogskift mister badgevalget.');
+check(switch_language_url('da') === '/badge?' . http_build_query($_GET), 'Sprogskift mister badgevalget.');
 check(locale_path('/en/alternatives/stripe', 'da') === '/alternativer/stripe', 'Forkert dansk alternativsti.');
 check(locale_path('/#produkter', 'en') === '/en#produkter', 'Forkert link til sektion på engelsk forside.');
 // 404s keep their language, including links and the restart control.
