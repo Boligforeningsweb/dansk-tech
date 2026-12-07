@@ -24,8 +24,6 @@ if ($count === 1) {
   $named = count($productNames) > 5 ? list_names(array_merge(array_slice($productNames, 0, 5), [t('flere')])) : list_names($productNames);
   $intro = t('Leder du efter et dansk alternativ til {name}? Disse {count} produkter er foreslået på vores liste til lignende behov: {products}. Læs om produkterne og få spørgsmål, der hjælper dig med at vurdere et skifte.', ['{name}' => $name, '{count}' => $count, '{products}' => $named]);
 }
-$intro .= t(' Produkterne har hovedkontor i Danmark, en dansk stifter eller medstifter, eller er primært dansk ejet.');
-
 // Meta description på maks. ca. 160 tegn: så mange produktnavne, der er plads til
 $description = '';
 for ($n = min(3, $count); $n >= 1; $n--) {
@@ -35,6 +33,15 @@ for ($n = min(3, $count); $n >= 1; $n--) {
     break;
   }
 }
+
+$editorial = load_json('data/alternative-editorial.json')[$alternative['slug']][locale()] ?? [];
+if (isset($editorial['title'])) {
+  $heading = $editorial['title'];
+  $title = $heading . ' | ' . t('Den danske tech stack');
+}
+$intro = $editorial['intro'] ?? $intro;
+$description = $editorial['description'] ?? $description;
+$intro .= t(' Produkterne har hovedkontor i Danmark, en dansk stifter eller medstifter, eller er primært dansk ejet.');
 
 $breadcrumbs = [[t('Forside'), locale_path('/')], [t('Alternativer'), locale_path('/alternativer')], [$name, $path]];
 
@@ -97,6 +104,23 @@ partial('site-header');
         partial('product-card', ['product' => $product, 'originalProducts' => $originalProducts, 'headingTag' => 'h2']);
       } ?>
     </ul>
+
+    <?php if (!empty($editorial['points'])): ?>
+    <section class="mt-16 max-w-prose sm:mt-20" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading" class="text-2xl font-semibold tracking-tight text-pretty text-gray-900 dark:text-white"><?php echo e($editorial['heading']); ?></h2>
+      <ul role="list" class="mt-8 space-y-8">
+        <?php foreach ($editorial['points'] as $point): ?>
+        <li class="border-t border-gray-200 pt-6 dark:border-gray-700">
+          <h3 class="text-lg/7 font-semibold text-gray-900 dark:text-white"><?php echo e($point['label']); ?></h3>
+          <p class="mt-3 text-base/7 text-gray-600 dark:text-gray-400">
+            <?php echo e($point['text']); ?>
+            <a class="font-medium text-gray-900 underline underline-offset-4 dark:text-white" href="<?php echo e($point['url']); ?>"><?php echo e($point['source']); ?></a>
+          </p>
+        </li>
+        <?php endforeach; ?>
+      </ul>
+    </section>
+    <?php endif; ?>
 
     <section id="faq" aria-labelledby="faq-heading" class="mt-16 max-w-prose sm:mt-20">
       <h2 id="faq-heading" class="text-2xl font-semibold tracking-tight text-pretty text-gray-900 dark:text-white"><?php echo e($faqHeading); ?></h2>

@@ -560,7 +560,7 @@
     "description": "SEO + GEO tracking",
     "alternatives": [
       "Ahrefs",
-      "SEMrush",
+      "Semrush",
       "Moz"
     ],
     "image": "images/morningscore.png"
@@ -1646,7 +1646,7 @@
     "name": "Rivaler.io",
     "url": "https://rivaler.io",
     "description": "Konkurrentovervågning, der samler konkurrenters annoncer, nyhedsbreve og ændringer på deres websites på tværs af kanaler i ét fælles overblik. Aktiviteten grupperes automatisk i kampagner og temaer, så marketing- og e-commerce-teams kan følge, hvordan konkurrenternes udspil udvikler sig over tid.",
-    "alternatives": ["Crayon", "Klue", "Kompyte", "Foreplay", "AdClarity", "Brandwatch", "SEMrush"],
+    "alternatives": ["Crayon", "Klue", "Kompyte", "Foreplay", "AdClarity", "Brandwatch", "Semrush"],
     "image": "images/rivaler.png"
   },
   {
@@ -1838,5 +1838,21 @@
       "ST Math"
     ],
     "image": "images/planetplus.png"
+  },
+  {
+    "name": "CleanStat",
+    "url": "https://www.cleanstat.dk/",
+    "description": "Dansk webstatistik med unikke besøg, sidevisninger og browserfordeling. Statistikken kan eksporteres til Excel.",
+    "alternatives": [
+      "Google Analytics"
+    ]
+  },
+  {
+    "name": "PrivacyStats",
+    "url": "https://privacystats.com/",
+    "description": "Webanalyse fra en københavnsk udbyder med trafikkilder, tilpassede hændelser og kampagnemåling med UTM-links.",
+    "alternatives": [
+      "Google Analytics"
+    ]
   }
 ]

@@ -1,0 +1,78 @@
+{
+  "google-analytics": {
+    "da": {
+      "title": "Danske alternativer til Google Analytics (GA4)",
+      "description": "Sammenlign alternativer til Google Analytics. CleanStat og PrivacyStats måler websitet, mens Alviss AI analyserer effekten af markedsføringen.",
+      "intro": "Hvis du vil skifte fra GA4, så begynd med de rapporter, du bruger i dag. CleanStat og PrivacyStats måler aktivitet på dit website. Alviss AI modellerer effekten af indsatser som markedsføring og priser.",
+      "heading": "Hvilke rapporter skal du kunne genskabe?",
+      "points": [
+        {"label": "Besøg og sidevisninger", "text": "CleanStat viser unikke besøg, sidevisninger og browserfordeling og kan eksportere statistikken til Excel.", "source": "CleanStat", "url": "https://www.cleanstat.dk/"},
+        {"label": "Kampagner og konverteringer", "text": "PrivacyStats måler trafikkilder, UTM-kampagner og tilpassede hændelser. Afprøv de mål, du bruger til daglig, eksempelvis formularer eller køb.", "source": "PrivacyStats", "url": "https://privacystats.com/"},
+        {"label": "Webshop og annonceintegrationer", "text": "Har du rapporter med varelinjer, omsætning eller data fra annonceplatforme i GA4, så test disse særskilt. Eksportér de historiske rapporter, du stadig skal kunne bruge.", "source": "Google Analytics’ e-handelsrapporter", "url": "https://support.google.com/analytics/answer/12924131"}
+      ]
+    },
+    "en": {
+      "title": "Danish alternatives to Google Analytics (GA4)",
+      "description": "Compare alternatives to Google Analytics. CleanStat and PrivacyStats measure website activity, while Alviss AI models marketing impact.",
+      "intro": "If you are switching from GA4, start with the reports you use today. CleanStat and PrivacyStats measure activity on your website. Alviss AI models the impact of activities such as marketing and pricing.",
+      "heading": "Which reports do you need to recreate?",
+      "points": [
+        {"label": "Visits and page views", "text": "CleanStat reports unique visits, page views and browser breakdowns, with Excel exports.", "source": "CleanStat", "url": "https://www.cleanstat.dk/"},
+        {"label": "Campaigns and conversions", "text": "PrivacyStats measures traffic sources, UTM campaigns and custom events. Test the goals you use regularly, such as form submissions or purchases.", "source": "PrivacyStats", "url": "https://privacystats.com/"},
+        {"label": "Ecommerce and advertising integrations", "text": "If your GA4 reports use line items, revenue or ad platform data, test those separately. Export any historical reports you still need.", "source": "Google Analytics ecommerce reports", "url": "https://support.google.com/analytics/answer/12924131?hl=en"}
+      ]
+    }
+  },
+  "shopify": {
+    "da": {
+      "description": "Find danske alternativer til Shopify. Sammenlign Shoporama som hostet løsning, og gennemgå import, checkout og salg til flere markeder før et skifte.",
+      "heading": "Shopify eller Shoporama?",
+      "points": [
+        {"label": "Daglig drift", "text": "Shoporama tilbyder en hostet webshop med værktøjer til SEO, markedsføring og ordrer. Gennemgå de Shopify-apps, dit team bruger til lager, fragt og regnskab, og find ud af hvordan hver arbejdsgang kan løses.", "source": "Shoporamas funktioner", "url": "https://www.shoporama.dk/features"},
+        {"label": "Flytning af webshop", "text": "Shoporama har en produktimport fra Shopify. Prøv den med et udsnit af kataloget, og lav en særskilt plan for kunder, ordrehistorik, tema og gamle produkt-URL’er.", "source": "Shoporamas importvejledning", "url": "https://www.shoporama.dk/article/shopify-import"},
+        {"label": "Checkout og markeder", "text": "Hvis du bruger Shopify Markets, så kontrollér valuta, betalingsmetoder og checkout for hvert land, du sælger til. Test en ordre og en refundering, før du flytter salget.", "source": "Shopifys vejledning om betaling på tværs af markeder", "url": "https://help.shopify.com/en/manual/international/payments"}
+      ]
+    },
+    "en": {
+      "description": "Find Danish alternatives to Shopify. Compare Shoporama as a hosted option and review import, checkout and international selling before a move.",
+      "heading": "Shopify or Shoporama?",
+      "points": [
+        {"label": "Day-to-day operations", "text": "Shoporama provides a hosted shop with tools for SEO, marketing and order management. List the Shopify apps your team uses for stock, shipping and accounting, then work out how to cover each workflow.", "source": "Shoporama features", "url": "https://www.shoporama.dk/features"},
+        {"label": "Moving your shop", "text": "Shoporama can import products from Shopify. Run a trial with part of your catalogue and plan separately for customers, order history, your theme and old product URLs.", "source": "Shoporama import guide", "url": "https://www.shoporama.dk/article/shopify-import"},
+        {"label": "Checkout and markets", "text": "If you use Shopify Markets, check currencies, payment methods and checkout for every country you sell to. Test one purchase and one refund before the move.", "source": "Shopify guide to payments across markets", "url": "https://help.shopify.com/en/manual/international/payments"}
+      ]
+    }
+  },
+  "stripe": {
+    "da": {
+      "description": "Sammenlign danske alternativer til Stripe. Quickpay og ePay er gateways, Clearhaus er indløser, og Alunta håndterer abonnementer og fakturering.",
+      "heading": "Hvilken del af Stripe vil du erstatte?",
+      "points": [
+        {"label": "Betalingsgateway", "text": "Quickpay og ePay forbinder din checkout med betalingsmetoder og indløser. Gennemgå korttyper, integration til din webshop og vilkår for refundering.", "source": "Clearhaus’ oversigt over gateways", "url": "https://helpdesk.clearhaus.com/dk/faq/"},
+        {"label": "Kortindløsning", "text": "Clearhaus indløser kortbetalinger og kan kombineres med eksempelvis Quickpay. Sammenlign både abonnementspris, transaktionsgebyrer og udbetalingsvilkår for den samlede opsætning.", "source": "Quickpays guide til Clearhaus", "url": "https://quickpay.net/dk/helpdesk/acquirers/clearhaus/"},
+        {"label": "Abonnementer og fakturering", "text": "Alunta håndterer abonnementsfakturering og kan bruge Stripe som betalingsudbyder. Hvis du overvejer at skifte fra Stripe Billing, så test en fornyelse, bogføring og flytning af abonnementer i den opsætning, du vil bruge.", "source": "Aluntas Stripe-integration", "url": "https://alunta.com/da/apps-and-integrations/stripe/"}
+      ]
+    },
+    "en": {
+      "description": "Compare Danish alternatives to Stripe. Quickpay and ePay are gateways, Clearhaus is a card acquirer, and Alunta handles subscriptions and billing.",
+      "heading": "Which part of Stripe do you want to replace?",
+      "points": [
+        {"label": "Payment gateway", "text": "Quickpay and ePay connect checkout to payment methods and an acquirer. Check supported cards, integration with your shop and how refunds work.", "source": "Clearhaus gateway overview", "url": "https://helpdesk.clearhaus.com/dk/faq/"},
+        {"label": "Card acquiring", "text": "Clearhaus handles card acquiring and can be paired with Quickpay. Compare subscription costs, transaction fees and payout terms for the whole setup.", "source": "Quickpay’s Clearhaus guide", "url": "https://quickpay.net/helpdesk/acquirers/clearhaus/"},
+        {"label": "Subscriptions and billing", "text": "Alunta handles subscription billing and can use Stripe as the payment provider. If you are switching from Stripe Billing, test a renewal, accounting and subscription migration with your proposed setup.", "source": "Alunta’s payments FAQ", "url": "https://alunta.com/en/faq-2/"}
+      ]
+    }
+  },
+  "facebook": {
+    "da": {
+      "title": "Alternativer til Facebook-grupper for boligforeninger",
+      "description": "Se Boligforeningsweb og NaboPortalen som alternativer til Facebook-grupper til beboerkommunikation og administration i boligforeninger.",
+      "intro": "Bruger jeres boligforening en Facebook-gruppe til beskeder og spørgsmål fra beboere? Se to danske værktøjer til beboerkommunikation og foreningsdrift, og gennemgå hvordan beboere får adgang og besked om nye opslag."
+    },
+    "en": {
+      "title": "Facebook group alternatives for housing associations",
+      "description": "Compare two Danish alternatives to Facebook groups for resident communications and housing association management.",
+      "intro": "Does your housing association use a Facebook group for notices and resident questions? Explore two Danish tools for resident communications and managing an association, and check how residents sign in and receive updates."
+    }
+  }
+}

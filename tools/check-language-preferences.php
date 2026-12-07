@@ -17,22 +17,6 @@ register_shutdown_function(function() use (&$server, $cache) {
   rmdir($cache);
 });
 try {
-  $headers = [
-    '' => 'da', 'da-DK,da;q=0.9,en;q=0.8' => 'da', 'en-US,en;q=0.9' => 'en',
-    'de-DE,de;q=0.9' => 'da', 'de-DE,en-GB;q=0.8,da;q=0.5' => 'en',
-    'en;q=0.4,da;q=0.9' => 'da', 'da;q=0,en;q=0.5' => 'en',
-    'en;q=0' => 'da', '*' => 'da', 'EN-gb;Q=0.9,da;q=0.2' => 'en',
-    'en;q=1.5,da;q=0.5' => 'da', 'en;q=wat,da;q=0.3' => 'da',
-    'en;q=0.8,da;q=0.8' => 'en', 'da;q=0.8,en;q=0.8' => 'da',
-  ];
-  foreach ($headers as $header => $language) {
-    check(browser_language($header) === $language, 'Forkert browserprioritering: ' . $header);
-  }
-  foreach (['da', 'en', 'invalid', ['en']] as $cookie) {
-    $_COOKIE[LANGUAGE_COOKIE] = $cookie;
-    $_SERVER['HTTP_ACCEPT_LANGUAGE'] = 'en-US';
-    check(preferred_language() === ($cookie === 'da' ? 'da' : 'en'), 'Ugyldig cookieprioritering.');
-  }
   // Ask the OS for an available local port, then start the actual front controller.
   $socket = stream_socket_server('tcp://127.0.0.1:0', $errorNumber, $errorMessage);
   check($socket !== false, 'Kunne ikke finde en ledig testport.');
@@ -53,7 +37,7 @@ try {
   $request = function($path, $accept = '', $cookie = '', $agent = 'DTS-Preference-Review') use ($port) {
     $headers = ['User-Agent: ' . $agent];
     if ($accept !== '') $headers[] = 'Accept-Language: ' . $accept;
-    if ($cookie !== '') $headers[] = 'Cookie: ' . LANGUAGE_COOKIE . '=' . $cookie;
+    if ($cookie !== '') $headers[] = 'Cookie: dts_language=' . $cookie;
     $context = stream_context_create(['http' => ['header' => implode("\r\n", $headers), 'ignore_errors' => true, 'follow_location' => 0, 'timeout' => 10]]);
     $body = file_get_contents('http://127.0.0.1:' . $port . $path, false, $context);
     check($body !== false, 'HTTP-request fejlede: ' . $path);
@@ -66,22 +50,25 @@ try {
   };
   $cases = [
     ['/', '', '', 200, null, 'da'],
-    ['/', 'en-US,en;q=0.9', '', 302, '/en', null],
+    ['/', 'en-US,en;q=0.9', '', 200, null, 'da'],
     ['/', 'de-DE,de;q=0.9', '', 200, null, 'da'],
-    ['/', 'da-DK', 'en', 302, '/en', null],
-    ['/', 'en-US', 'da', 200, null, 'da'],
-    ['/', 'en-US', 'invalid', 302, '/en', null],
-    ['/?q=Stripe&utm_source=test', 'en-GB', '', 302, '/en?q=Stripe&utm_source=test', null],
-    ['/?site_language=da', 'en-US', 'en', 200, null, 'da'],
-    ['/?site_language=da', 'en-US', '', 200, null, 'da'],
-    ['/en?site_language=en', 'da-DK', 'da', 200, null, 'en'],
-    ['/en?site_language=da', 'en-US', 'en', 302, '/?site_language=da', null],
+    ['/', 'da-DK', 'en', 200, null, 'da'],
+    ['/en', 'da-DK', 'da', 200, null, 'en'],
+    ['/?q=Stripe&utm_source=test', 'en-GB', '', 200, null, 'da'],
+    ['/?site_language=da', 'en-US', 'en', 301, '/', null],
+    ['/?site_language=en&q=Stripe&utm_source=test', 'da-DK', 'da', 301, '/en?q=Stripe&utm_source=test', null],
+    ['/en?site_language=en', 'da-DK', 'da', 301, '/en', null],
+    ['/en?site_language=da', 'en-US', 'en', 301, '/', null],
+    ['/en?site_language=invalid&q=Stripe', 'en-US', 'en', 301, '/en?q=Stripe', null],
+    ['/en?site_language[]=da', 'en-US', 'en', 301, '/en', null],
     ['/alternativer/stripe', 'en-US', 'en', 200, null, 'da'],
-    ['/en/alternatives/stripe', 'da-DK', 'da', 200, null, 'en'],
-    ['/en/badge?produkt=alunta-com&sprog=da', 'da-DK', 'da', 200, null, 'en'],
+    ['/en/alternatives/stripe', 'da-DK', '', 200, null, 'en'],
+    ['/en/alternatives/stripe?site_language=da', 'en-US', '', 301, '/alternativer/stripe', null],
+    ['/en/badge?produkt=alunta-com&sprog=da', 'da-DK', '', 200, null, 'en'],
+    ['/en/badge?produkt=alunta-com&sprog=da&site_language=da', '', '', 301, '/badge?produkt=alunta-com&sprog=da', null],
     ['/', 'en-US', 'en', 200, null, 'da', 'Googlebot'],
-    ['/', 'en-US', '', 200, null, 'da', 'facebookexternalhit/1.1'],
     ['/en', 'da-DK', '', 200, null, 'en', 'Googlebot'],
+    ['/en//example.com?site_language=da', 'en-US', '', 404, null, 'en'],
   ];
   foreach ($cases as $case) {
     [$path, $accept, $cookie, $status, $location, $language] = $case;
@@ -92,20 +79,14 @@ try {
       check(str_contains($body, '<html lang="' . $language . '"'), 'Forkert HTML-sprog: ' . $path);
       check(($response['content-language'] ?? '') === language_tag($language), 'Forkert Content-Language.');
     }
-    if ($path === '/') {
-      check(str_contains($response['vary'] ?? '', 'Cookie') && str_contains($response['vary'] ?? '', 'Accept-Language'), 'Forsiden mangler Vary.');
-    }
-    check(str_contains($response['cache-control'] ?? '', 'no-store'), 'Sprogvalg kan caches på tværs af brugere.');
-  }
-  [$response] = $request('/en', 'da-DK');
-  foreach (['dts_language=en', 'Max-Age=31536000', 'HttpOnly', 'SameSite=Lax', 'path=/'] as $attribute) {
-    check(str_contains($response['set-cookie'] ?? '', $attribute), 'Sprog-cookien mangler ' . $attribute);
+    check(!isset($response['set-cookie']), 'Sprog afhænger af en cookie: ' . $path);
+    check(!str_contains($response['vary'] ?? '', 'Accept-Language'), 'Sprog varierer med browseren: ' . $path);
   }
   foreach (['/sitemap.xml', '/badge/vi-stoetter-dansk-tech.svg', '/en/badge/vi-stoetter-dansk-tech.svg'] as $path) {
     [$response] = $request($path, 'en-US', 'da');
     check($response['status'] === 200 && !isset($response['set-cookie']), 'En ressource ændrer sprogpræferencen: ' . $path);
   }
-  echo 'OK: ' . count($headers) . ' browserprioriteringer, cookieprioritet, ' . count($cases) . " HTTP-forløb, direkte links, bots, cookie-attributter og ressourcer.\n";
+  echo 'OK: ' . count($cases) . " HTTP-forløb med faste sprog-URL’er, gamle links, crawlere og ressourcer.\n";
 } catch (Throwable $error) {
   fwrite(STDERR, 'FEJL: ' . $error->getMessage() . "\n");
   exit(1);

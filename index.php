@@ -4,7 +4,6 @@ define('APP_ROOT', __DIR__);
 require APP_ROOT . '/lib/bootstrap.php';
 
 $path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
-$requestedPath = $path;
 $query = $_SERVER['QUERY_STRING'] ?? '';
 $queryString = $query !== '' ? '?' . $query : '';
 
@@ -41,8 +40,6 @@ if (preg_match('#^/cache/favicons/([a-z0-9.-]+)\.png$#', $path, $match)) {
   serve_favicon($match[1]);
   exit;
 }
-
-handle_language_preference($requestedPath);
 
 switch ($path) {
   case '/':

@@ -50,17 +50,16 @@ async function main() {
     assert(engines[engine], 'Unsupported DTS_BROWSER.');
     browser = await engines[engine].launch({ headless: true, ...(process.env.DTS_CHROME_PATH ? { executablePath: process.env.DTS_CHROME_PATH } : {}) });
 
-    for (const [locale, expected] of [['en-US', 'en'], ['da-DK', 'da'], ['de-DE', 'da']]) {
-      await check(`fresh ${locale} visitor selects ${expected}`, async () => {
+    for (const locale of ['en-US', 'da-DK', 'de-DE']) {
+      await check(`homepage language follows the URL in ${locale}`, async () => {
         const c = await context({ locale }); const p = await c.newPage();
-        await p.goto(origin + '/'); assert.equal(await p.locator('html').getAttribute('lang'), expected);
-        const cookie = (await c.cookies()).find(x => x.name === 'dts_language');
-        assert.equal(cookie.value, expected); assert(cookie.httpOnly); assert.equal(cookie.sameSite, 'Lax');
-        assert(cookie.expires > Date.now() / 1000 + 300 * 86400);
+        await p.goto(origin + '/'); assert.equal(await p.locator('html').getAttribute('lang'), 'da');
+        await p.goto(origin + '/en'); assert.equal(await p.locator('html').getAttribute('lang'), 'en');
+        assert(!(await c.cookies()).some(cookie => cookie.name === 'dts_language'));
         await c.close();
       });
     }
-    await check('explicit selection overrides browser, persists, and keeps search/fragment', async () => {
+    await check('explicit selection opens the clean URL and keeps search and fragment', async () => {
       const c = await context({ locale: 'en-US' }); const p = await c.newPage();
       await p.goto(origin + '/en#produkter'); await p.locator('#product-search').fill('Stripe');
       const count = await p.locator('[data-product]:visible').count();
@@ -68,10 +67,6 @@ async function main() {
       await p.waitForURL(url => url.pathname === '/' && !url.searchParams.has('site_language'));
       assert.equal(new URL(p.url()).hash, '#produkter'); assert.equal(new URL(p.url()).searchParams.get('q'), 'Stripe');
       assert.equal(await p.locator('[data-product]:visible').count(), count);
-      await p.goto(origin + '/'); assert.equal(await p.locator('html').getAttribute('lang'), 'da');
-      await p.goto(origin + '/en/alternatives/stripe'); assert.equal(await p.locator('html').getAttribute('lang'), 'en');
-      await p.goto(origin + '/'); assert.equal(new URL(p.url()).pathname, '/en');
-      await p.goto(origin + '/alternativer/stripe'); assert.equal(await p.locator('html').getAttribute('lang'), 'da');
       await c.close();
     });
     await check('language links preserve search and section when opened in a new tab', async () => {
@@ -84,6 +79,7 @@ async function main() {
         const count = await p.locator('[data-product]:visible').count();
         const link = p.locator('[data-language-link][lang=' + target + ']');
         const destination = new URL(await link.getAttribute('href'), origin);
+        assert(!destination.searchParams.has('site_language'));
         assert.equal(destination.searchParams.get('q'), 'Stripe');
         assert.equal(destination.searchParams.get('utm_source'), 'review');
         assert.equal(destination.hash, '#produkter');
@@ -167,7 +163,7 @@ async function main() {
       const c = await context({ javaScriptEnabled: false, locale: 'en-US' }); const p = await c.newPage();
       await p.goto(origin + '/en'); await c.clearCookies();
       await p.locator('[data-language-link][lang=da]').click();
-      assert.equal(await p.locator('html').getAttribute('lang'), 'da'); assert(new URL(p.url()).searchParams.has('site_language'));
+      assert.equal(await p.locator('html').getAttribute('lang'), 'da'); assert(!new URL(p.url()).searchParams.has('site_language'));
       await c.close();
     });
     await check('system theme, manual override, and override persistence', async () => {
@@ -208,6 +204,11 @@ async function main() {
       const logo = p.locator('li[data-name=ethnote] img'); await logo.scrollIntoViewIfNeeded();
       await p.waitForFunction(() => document.querySelector('li[data-name=ethnote] img').naturalWidth > 0);
       assert((await logo.getAttribute('src')).startsWith('/images/'));
+      const aluntaLogo = p.locator('li[data-name="alunta.com"] img');
+      await aluntaLogo.scrollIntoViewIfNeeded();
+      await p.waitForFunction(() => document.querySelector('li[data-name="alunta.com"] img').naturalWidth > 0);
+      assert((await aluntaLogo.getAttribute('src')).startsWith('/images/product-logos/'));
+      assert((await aluntaLogo.evaluate(image => Math.max(image.naturalWidth, image.naturalHeight))) <= 64);
       const footer = p.locator('footer img'); await footer.scrollIntoViewIfNeeded();
       await p.waitForFunction(() => document.querySelector('footer img').naturalWidth > 0);
       assert.equal(new URL(await footer.getAttribute('src'), origin).origin, origin); await c.close();
@@ -222,7 +223,7 @@ async function main() {
     const paths = ['/', '/alternativer', '/alternativer/stripe', '/alternativer/adobe-acrobat', '/alternativer/microsoft-dynamics-365-field-service', '/badge', '/badge?produkt=alunta-com', '/badge?produkt=alunta-com&badge=listet-paa-dansktechstack', '/missing-browser-check'];
     for (const lang of ['da', 'en']) for (const theme of ['light', 'dark']) {
       await check(`${lang}/${theme}: 9 templates, text resize and accessibility`, async () => {
-        const c = await context({ colorScheme: theme }); await c.addCookies([{ name: 'dts_language', value: lang, url: origin }]);
+        const c = await context({ colorScheme: theme });
         const p = await c.newPage(); const errors = []; p.on('pageerror', e => errors.push(e.message));
         for (const pathname of paths) {
           const target = lang === 'en' ? '/en' + (pathname === '/' ? '' : pathname.replace('/alternativer', '/alternatives')) : pathname;

@@ -26,6 +26,10 @@ $hiddenAlternatives = count($alternatives) - count($shownAlternatives);
 
 $faviconUrl = favicon_url($url);
 $imageUrl = product_image_url($product) ?? $faviconUrl;
+$thumbnail = $imageUrl && $imageUrl !== $faviconUrl ? '/images/product-logos/' . basename($imageUrl) . '.webp' : null;
+if ($thumbnail && is_file(APP_ROOT . $thumbnail)) {
+  $imageUrl = $thumbnail;
+}
 $fallbackUrl = $imageUrl !== $faviconUrl ? $faviconUrl : '';
 
 $isOriginal = in_array($url, $originalProducts);
