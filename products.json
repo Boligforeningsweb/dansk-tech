@@ -1854,5 +1854,11 @@
     "alternatives": [
       "Google Analytics"
     ]
+  },
+  {
+    "name": "Coachplan",
+    "url": "https://coachplan.dk",
+    "description": "Dansk platform til personlige trænere og coaches med træningsprogrammer, kostplaner, opfølgning, chat og betalinger i én app til både coach og klient.",
+    "alternatives": ["Trainerize", "TrueCoach", "Everfit"]
   }
 ]
