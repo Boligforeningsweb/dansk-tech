@@ -1,5 +1,11 @@
 [
  {
+    "name": "VISPIL.dk",
+    "url": "https://vispil.dk",
+    "description": "Gameshow i browseren til fester, firmaarrangementer og teambuilding: quiz og selskabslege vises på tv eller storskærm, og deltagerne svarer fra deres egen mobil – uden app eller konto. Værten er storken Anton, og spillet kører på dansk, engelsk, ukrainsk og russisk, også med flere sprog i samme rum.",
+    "alternatives": ["Jackbox Games", "Kahoot!"]
+  },
+ {
     "name": "BeClevr",
     "url": "https://beclevr.dk",
     "description": "Dansk privatøkonomisk platform med automatisk banksynkronisering, budgettering, kategorisering af bankposteringer, abonnementsoverblik og opsparingsmål.",
