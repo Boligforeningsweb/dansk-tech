@@ -1,4 +1,10 @@
 [
+  {
+    "name": "Baseticket",
+    "url": "https://baseticket.net",
+    "description": "Helpdesk og knowledge base software bygget i Danmark med alt hvad dit team har brug for: indbygget AI hostet i EU, custom fields, rapportering, kundeportal, et elegant og lynende hurtigt interface, alle kan bruge, og meget mere",
+    "alternatives": ["Freshdesk","FreeScout","Zendesk","Supportbench","Help Scout","Zoho Desk","SolarWinds","Kayako","Crisp","HappyFox","Jitbit","Request Tracker"]
+  },
  {
     "name": "VISPIL.dk",
     "url": "https://vispil.dk",
