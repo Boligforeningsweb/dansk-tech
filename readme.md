@@ -32,28 +32,6 @@ Initiativet er startet af en gruppe danske iværksættere, chefer og investorer,
 <a id="bidrag"></a>
 <a id="-hvordan-bidrager-du"></a>
 
-## 🤝 Foreslå et produkt eller en rettelse
-
-Du kan bidrage på to måder:
-
-- **Send et forslag:** [Opret et issue på GitHub](https://github.com/Boligforeningsweb/dansk-tech/issues/new). Skriv produktets navn, hjemmeside, en kort beskrivelse, dets danske tilknytning og hvilke internationale produkter det er et alternativ til. Du behøver ikke skrive kode. Du kan også foreslå rettelser til eksisterende oplysninger.
-- **Lav en pull request:** Tilføj eller ret produktet i [products.json](products.json). Se vejledningen nedenfor.
-
-Projektet er non-profit. Det koster ikke noget at blive optaget, og du behøver ikke sætte et badge på dit website.
-
-<a id="kriterier"></a>
-<a id="-retningslinjer-for-bidrag"></a>
-
-## 📋 Hvilke produkter kan komme med?
-
-Produktet skal have mindst én af disse danske tilknytninger:
-
-- Hovedkontor i Danmark.
-- Dansk stifter eller medstifter.
-- Primært dansk ejerskab.
-
-Det skal også kunne bruges i en tech stack hos fx en softwarevirksomhed, en SaaS-virksomhed eller en webshop. Beskriv, hvad produktet gør, og hvilke behov det kan dække. Undgå udokumenterede løfter om funktioner, sikkerhed eller datalagring.
-
 ## ✏️ Tilføj et produkt direkte på GitHub
 
 Du behøver ikke installere noget eller starte sitet lokalt.
@@ -88,6 +66,23 @@ Skriv **ét alternativ pr. element**: `["Wix", "WordPress"]`, ikke `["Wix, WordP
 **Til et almindeligt produktforslag skal du kun ændre `products.json`.** Du skal ikke ændre `original-products.json`, sitets kode eller filerne i `data/`. Vedligeholderne håndterer engelske oversættelser og eventuelle AI-forklaringer. En manglende oversættelse blokerer ikke dit produktforslag.
 
 Et nyt logo er valgfrit. Hvis du vil tilføje et, kan du også vedlægge billedfilen i `images/` og angive stien i `image`.
+
+
+Projektet er non-profit. Det koster ikke noget at blive optaget, og du behøver ikke sætte et badge på dit website.
+
+<a id="kriterier"></a>
+<a id="-retningslinjer-for-bidrag"></a>
+
+## 📋 Hvilke produkter kan komme med?
+
+Produktet skal have mindst én af disse danske tilknytninger:
+
+- Hovedkontor i Danmark.
+- Dansk stifter eller medstifter.
+- Primært dansk ejerskab.
+
+Det skal også kunne bruges i en tech stack hos fx en softwarevirksomhed, en SaaS-virksomhed eller en webshop. Beskriv, hvad produktet gør, og hvilke behov det kan dække. Undgå udokumenterede løfter om funktioner, sikkerhed eller datalagring.
+
 
 ### Hvad betyder de automatiske checks?
 
@@ -130,7 +125,7 @@ Sitet findes på [dansk](https://dansktechstack.dk/) og [engelsk](https://danskt
 
 På [badgesiden](https://dansktechstack.dk/badge) kan du hente gratis badges på begge sprog, fx **Dansk tech** eller **Nordic tech**, samt badges med konkrete alternativnavne. Badges er frivillige.
 
-**English contributions are welcome.** To suggest a product or correction, [open an issue](https://github.com/Boligforeningsweb/dansk-tech/issues/new) with its name, URL, description, connection to Denmark and international alternatives. No coding or Danish translation is required to submit an issue.
+**English contributions are welcome.** To suggest a product or correction, create a pull request with its name, URL, description.
 
 ## 🛠️ Udvikling og vedligeholdelse
 
@@ -142,7 +137,7 @@ Repositoryet indeholder endnu ikke en `LICENSE`-fil. Kontakt projektets vedligeh
 
 ## 📧 Kontakt
 
-Har du spørgsmål eller forslag? [Opret et issue](https://github.com/Boligforeningsweb/dansk-tech/issues/new), eller skriv til [kontakt@langsom.com](mailto:kontakt@langsom.com).
+Har du et spørgsmål? [Opret et issue](https://github.com/Boligforeningsweb/dansk-tech/issues/new), eller skriv til [kontakt@langsom.com](mailto:kontakt@langsom.com).
 
 Tak til alle, der bidrager til at gøre danske tech-produkter mere synlige.
 

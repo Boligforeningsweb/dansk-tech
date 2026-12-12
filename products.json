@@ -1880,9 +1880,39 @@
     "alternatives": ["Trainerize", "TrueCoach", "Everfit"]
   },
   {
+    "name": "InfoPeak.io",
+    "url": "https://infopeak.io/da/",
+    "description": "Mail med eget domæne, kalender, kontakter, filer, dokumenter, regneark og adgangskoder på én europæisk konto uden reklamer. Data gemmes i EU.",
+    "alternatives": ["Google Workspace", "Microsoft 365", "Gmail", "Dropbox"]
+  },
+  {
+    "name": "Diverge",
+    "url": "https://askdiverge.ai",
+    "description": "AI-shoppingassistent til webshops, der guider kunder i søgning, på produktsider og i chat før og efter køb, og håndterer kundeservice om ordrer og returneringer.",
+    "alternatives": ["Intercom", "Zendesk", "Gorgias", "Algolia", "Chatbase"]
+  },
+  {
+    "name": "Jobtal.dk",
+    "url": "https://jobtal.dk",
+    "description": "Viser hvad 400 job typisk betaler i Danmark, hvad du får udbetalt efter skat, og hvad a-kasser og fagforeninger koster. Bygget på tal fra Danmarks Statistik.",
+    "alternatives": ["Glassdoor", "PayScale", "Salary.com"]
+  },
+  {
+    "name": "Socii.dk",
+    "url": "https://socii.dk",
+    "description": "Socii.dk har sider, grupper, egen messenger-app: Sociale medier som du kender det. Men dansk ejet og øverste ledelse vælges af medlemmerne. Gratis. Nemt at skifte til for Facebookbrugere. Mulighed for ID-verifikation. Server hos Hetzner. Har allerede et levende og varieret feed.",
+    "alternatives": ["Facebook", "X"]
+  },
+  {
+    "name": "KvikSign",
+    "url": "https://kviksign.com",
+    "description": "Dansk platform til juridisk bindende digital signatur, filoverførsel, identitetsbekræftelse og formularer med MitID, MitID Erhverv og svensk BankID",
+    "alternatives": ["DocuSign", "Adobe Sign", "PandaDoc"]
+  },
+  {
     "name": "Ejerblik",
     "url": "https://ejerblik.com",
     "description": "Ejerblik er for digitale aktiver, hvad CRM er for kunder. Én fortegnelse over virksomhedens domæner, abonnementer, licenser, konti og adgange: hvem der ejer dem, og hvem der kan logge ind.",
     "alternatives": ["Zluri", "Torii", "Productiv", "Cledara", "Substly"]
-  }
+   }
 ]
