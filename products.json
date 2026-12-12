@@ -1,4 +1,10 @@
 [
+    {
+    "name": "Obmondo",
+    "url": "https://obmondo.dk",
+    "description": "Obmondo bygger og administrerer dine Linux- og Kubernetes-systemer ved hjælp af egenudviklede open source-platforme ( KubeAid.io og LinuxAid.io ) - der giver dig fuld suverænitet og sikrer dit frie valg af leverandører af hosting/cloud, og tilbyder overvågning, sikkerhed og support døgnet rundt.",
+    "alternatives": ["Azure","Microsoft","Google Cloud","Amazon Cloud","AWS"]
+  },
   {
     "name": "Baseticket",
     "url": "https://baseticket.net",
