@@ -1920,5 +1920,11 @@
     "url": "https://ejerblik.com",
     "description": "Ejerblik er for digitale aktiver, hvad CRM er for kunder. Én fortegnelse over virksomhedens domæner, abonnementer, licenser, konti og adgange: hvem der ejer dem, og hvem der kan logge ind.",
     "alternatives": ["Zluri", "Torii", "Productiv", "Cledara", "Substly"]
-   }
+  },
+  {
+    "name": "Zoios.io",
+    "url": "https://zoios.io",
+    "description": "Dansk platform til at måle medarbejdertrivsel med anonyme pulsmålinger. HR og ledere kan følge udviklingen i trivsel og engagement på teamniveau og få forslag til, hvordan de kan følge op på medarbejdernes feedback.",
+    "alternatives": ["Culture Amp", "Workleap"]
+  }
 ]
