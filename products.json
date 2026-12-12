@@ -1531,6 +1531,12 @@
     ]
   },
   {
+    "name": "Gitte AI",
+    "url": "https://gitte.ai",
+    "description": "Unik, dansk GitOps-bot der hjælper dig med at overholde retningslinjer for Git-baseret udvikling, lave PR-reviews og i det hele tiden være sparringspartner som en del af dit Git-team. AI og data kører 100% i danske og europæisk ejede og kontollerede datacentre. Gitte har kun 2 under-databehandlere (1 dansk, 1 tysk)! Ejet, udviklet og drevet af Librelab ApS (https://librelab.eu).",
+    "alternatives": ["Copilot", "Dosubot"]
+  },
+  {
     "name": "biosuite",
     "url": "https://biosuite.io",
     "description": "Procurement- og spend management-software til biotech virksomheder.",
