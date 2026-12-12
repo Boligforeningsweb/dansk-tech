@@ -1878,5 +1878,11 @@
     "url": "https://coachplan.dk",
     "description": "Dansk platform til personlige trænere og coaches med træningsprogrammer, kostplaner, opfølgning, chat og betalinger i én app til både coach og klient.",
     "alternatives": ["Trainerize", "TrueCoach", "Everfit"]
+  },
+  {
+    "name": "Ejerblik",
+    "url": "https://ejerblik.com",
+    "description": "Ejerblik er for digitale aktiver, hvad CRM er for kunder. Én fortegnelse over virksomhedens domæner, abonnementer, licenser, konti og adgange: hvem der ejer dem, og hvem der kan logge ind.",
+    "alternatives": ["Zluri", "Torii", "Productiv", "Cledara", "Substly"]
   }
 ]
