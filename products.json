@@ -1908,5 +1908,11 @@
     "url": "https://kviksign.com",
     "description": "Dansk platform til juridisk bindende digital signatur, filoverførsel, identitetsbekræftelse og formularer med MitID, MitID Erhverv og svensk BankID",
     "alternatives": ["DocuSign", "Adobe Sign", "PandaDoc"]
-  }
+  },
+  {
+    "name": "Ejerblik",
+    "url": "https://ejerblik.com",
+    "description": "Ejerblik er for digitale aktiver, hvad CRM er for kunder. Én fortegnelse over virksomhedens domæner, abonnementer, licenser, konti og adgange: hvem der ejer dem, og hvem der kan logge ind.",
+    "alternatives": ["Zluri", "Torii", "Productiv", "Cledara", "Substly"]
+   }
 ]
