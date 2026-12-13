@@ -1927,5 +1927,11 @@
     "url": "https://zoios.io",
     "description": "Dansk platform til at måle medarbejdertrivsel med anonyme pulsmålinger. HR og ledere kan følge udviklingen i trivsel og engagement på teamniveau og få forslag til, hvordan de kan følge op på medarbejdernes feedback.",
     "alternatives": ["Culture Amp", "Workleap"]
+  },
+  {
+    "name": "Infobook.dk",
+    "url": "https://www.infobook.dk",
+    "description": "Dansk opslag i virksomheder, personer og ejendomme med regnskaber, ejere, ledelse og ejendomsdata fra CVR, årsrapporter og Datafordeleren.",
+    "alternatives": ["Dun & Bradstreet", "Creditsafe", "OpenCorporates"]
   }
 ]
