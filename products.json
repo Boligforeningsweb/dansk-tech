@@ -1954,9 +1954,9 @@
     "alternatives": ["Karbon", "TaxDome", "Financial Cents", "Jetpack Workflow", "Canopy", "Dext", "Hubdoc", "Expensify", "DocuSign", "Calendly", "Acuity Scheduling", "Toggl", "Harvest", "Mailchimp"]
   },
   {
-    "name": "Talkio AI",
+    "name": "Talkio",
     "url": "https://www.talkio.ai/partners/schools",
     "description": "AI-baseret sprogtræning for skoler og virksomheder. Elever og medarbejdere kan føre samtaler med AI på det sprog, de lærer, og få feedback på deres udtale.",
-    "alternatives": ["Babbel for Business"]
+    "alternatives": ["Babbel for Business", "Duolingo for Schools"]
   }
 ]
