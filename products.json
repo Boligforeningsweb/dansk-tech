@@ -1933,5 +1933,12 @@
     "url": "https://www.infobook.dk",
     "description": "Dansk opslag i virksomheder, personer og ejendomme med regnskaber, ejere, ledelse og ejendomsdata fra CVR, årsrapporter og Datafordeleren.",
     "alternatives": ["Dun & Bradstreet", "Creditsafe", "OpenCorporates"]
+  },
+  {
+    "name": "Dagni",
+    "url": "https://nordicintelligence.dk/dagni.html",
+    "description": "Dansk AI-assistent til fortrolige data med AI-chat, svar fra egen vidensbank og gældende lovgivning samt AI-agenter med danske integrationer. Data behandles i et nordisk datacenter og bruges ikke til træning.",
+    "alternatives": ["ChatGPT", "Microsoft Copilot", "Claude"],
+    "image": "images/dagni.webp"
   }
 ]
