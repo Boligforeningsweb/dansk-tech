@@ -1933,5 +1933,11 @@
     "url": "https://www.infobook.dk",
     "description": "Dansk opslag i virksomheder, personer og ejendomme med regnskaber, ejere, ledelse og ejendomsdata fra CVR, årsrapporter og Datafordeleren.",
     "alternatives": ["Dun & Bradstreet", "Creditsafe", "OpenCorporates"]
+  }, 
+  {
+    "name": "Moderation API",
+    "url": "https://moderationapi.com",
+    "description": "API til automatisk moderering af brugerindhold som tekst, billeder, video og lyd. Finder fx hadefuld tale, spam og personlige oplysninger og har en kø, hvor dit team kan gennemgå markeret indhold.",
+    "alternatives": ["OpenAI Moderation API", "Perspective API", "Amazon Rekognition"]
   }
 ]
