@@ -1933,5 +1933,11 @@
     "url": "https://www.infobook.dk",
     "description": "Dansk opslag i virksomheder, personer og ejendomme med regnskaber, ejere, ledelse og ejendomsdata fra CVR, årsrapporter og Datafordeleren.",
     "alternatives": ["Dun & Bradstreet", "Creditsafe", "OpenCorporates"]
+  },
+  {
+    "name": "Revihub",
+    "url": "https://revihub.dk",
+    "description": "Dansk værktøj til revisorer og bogholdere, der arbejder oven på e-conomic og Dinero. Revihub samler bilag, bankafstemning, regnskabskontrol, løn, tidsregistrering, opgaver, booking, dokumenter med digital underskrift og nyhedsbreve ét sted, og kunderne får deres egen portal og app til bilag, udlæg og beskeder.",
+    "alternatives": ["Karbon", "TaxDome", "Financial Cents", "Jetpack Workflow", "Canopy", "Dext", "Hubdoc", "Expensify", "DocuSign", "Calendly", "Acuity Scheduling", "Toggl", "Harvest", "Mailchimp"]
   }
 ]
