@@ -1935,6 +1935,13 @@
     "alternatives": ["Dun & Bradstreet", "Creditsafe", "OpenCorporates"]
   },
   {
+    "name": "Dagni",
+    "url": "https://nordicintelligence.dk/dagni.html",
+    "description": "Dansk AI-assistent til fortrolige data med AI-chat, svar fra egen vidensbank og gældende lovgivning samt AI-agenter med danske integrationer. Data behandles i et nordisk datacenter og bruges ikke til træning.",
+    "alternatives": ["ChatGPT", "Microsoft Copilot", "Claude"],
+    "image": "images/dagni.webp"
+  },{
+
     "name": "Revihub",
     "url": "https://revihub.dk",
     "description": "Dansk værktøj til revisorer og bogholdere, der arbejder oven på e-conomic og Dinero. Revihub samler bilag, bankafstemning, regnskabskontrol, løn, tidsregistrering, opgaver, booking, dokumenter med digital underskrift og nyhedsbreve ét sted, og kunderne får deres egen portal og app til bilag, udlæg og beskeder.",
