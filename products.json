@@ -232,14 +232,16 @@
     ]
   },
   {
-    "name": "Neuphlo",
+    "name": "Phlos",
     "url": "https://neuphlo.com",
-    "description": "Projektstyring med indbygget testmanagement,vidensdeling og chatkanaler. Neuphlo kan tilgås via mcp server og har integration til GitHub, GitLab, Addo Sign",
+    "image": "images/phlologo.png",
+    "description": "Phlos er desktop-appen til Neuphlo – ét sted til teamet, jeres AI-agenter og jeres kode. AI-kolleger med eget navn og rolle arbejder med jer i Rooms, Work, Pages og Code og kører de kodeagenter, I allerede bruger, som Claude Code og Codex.",
     "alternatives": [
       "Jira",
-      "Xray",
       "Linear",
-      "ALM"
+      "Notion",
+      "Confluence",
+      "Slack"
     ]
   },
   {
