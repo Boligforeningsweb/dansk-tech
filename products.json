@@ -1960,5 +1960,11 @@
     "url": "https://www.talkio.ai/partners/schools",
     "description": "AI-baseret sprogtræning for skoler og virksomheder. Elever og medarbejdere kan føre samtaler med AI på det sprog, de lærer, og få feedback på deres udtale.",
     "alternatives": ["Babbel for Business", "Duolingo for Schools"]
+  },
+  {
+    "name": "Zeldoc.ai",
+    "url": "https://zeldoc.ai",
+    "description": "Dansk enterprise AI-platform og API-gateway med open source-sprogmodeller hostet i Danmark, privat kode-AI til udviklere og styret adgang til eksterne AI-modeller. Samler API-nøgler, modeladgang, forbrugsgrænser og omkostningsstyring ét sted under én regning.",
+    "alternatives": ["OpenAI", "Anthropic", "OpenRouter", "Azure OpenAI", "Microsoft Foundry", "AWS Bedrock", "Google Vertex AI"]
   }
 ]
