@@ -813,6 +813,17 @@
     ]
   },
   {
+    "name": "Uintra",
+    "url": "https://uintra.dk/",
+    "description": "Dansk intranet til nyheder og videndeling. Kan integreres med Microsoft 365 og har 0 kr. i licens pr. medarbejder.",
+    "alternatives": [
+      "Sharepoint",
+      "Engage",
+      "Teams",
+      "Staffbase"
+    ]
+  },
+  {
     "name": "Umbraco",
     "url": "https://umbraco.com/",
     "description": "Verdens meste udbredte Open Source .NET CMS. Stort økosystem af gratis og betalte extensions. ",
