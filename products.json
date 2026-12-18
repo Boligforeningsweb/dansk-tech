@@ -1966,5 +1966,11 @@
     "url": "https://zeldoc.ai",
     "description": "Dansk enterprise AI-platform og API-gateway med open source-sprogmodeller hostet i Danmark, privat kode-AI til udviklere og styret adgang til eksterne AI-modeller. Samler API-nøgler, modeladgang, forbrugsgrænser og omkostningsstyring ét sted under én regning.",
     "alternatives": ["OpenAI", "Anthropic", "OpenRouter", "Azure OpenAI", "Microsoft Foundry", "AWS Bedrock", "Google Vertex AI"]
+  },
+  {
+    "name": "Inboxgame.com",
+    "url": "https://inboxgame.com",
+    "description": "Dansk gamification til webshops med Spilshopping: kunden køber direkte i spillet, og «Køb nu» lægger varen i kurven, 1 klik fra webshoppens egen kasse. Et alternativ til Scratcher.io og Playable med lave, faste priser uden binding, og I får spil som StyleSpin bygget til jer plus rådgivning undervejs.",
+    "alternatives": ["Scratcher.io", "Playable", "Qualifio", "Claspo", "Winday", "Bricqs"]
   }
 ]
