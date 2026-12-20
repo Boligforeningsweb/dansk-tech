@@ -1894,6 +1894,18 @@
     "image": "images/planetplus.png"
   },
   {
+    "name": "Skoleoverblikket",
+    "url": "https://skoleoverblikket.dk",
+    "description": "Dansk skoleadministration til friskoler, der samler skema, SFO, ugeplan, fravær og forældrekontakt i ét system. Skemabyggeren advarer med det samme om dobbeltbookede lærere og lokaler, og eksisterende skemaer kan importeres fra Excel, CSV eller PDF.",
+    "alternatives": [
+      "Untis",
+      "aSc Timetables",
+      "EduPage",
+      "PowerSchool"
+    ],
+    "image": "images/skoleoverblikket.png"
+  },
+  {
     "name": "CleanStat",
     "url": "https://www.cleanstat.dk/",
     "description": "Dansk webstatistik med unikke besøg, sidevisninger og browserfordeling. Statistikken kan eksporteres til Excel.",
