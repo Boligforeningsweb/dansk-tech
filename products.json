@@ -1281,6 +1281,22 @@
     ]
   },
   {
+    "name": "Kupro",
+    "url": "https://kupro.dk",
+    "description": "Dansk issue tracker med en mødeagent, der foreslår ændringer til opgaverne, som teamet godkender. Har sprints, leveranceplan og adgang for AI-agenter via API, CLI og MCP. Data ligger i EU, og den lukkede beta er gratis.",
+    "alternatives": [
+      "Jira",
+      "Linear",
+      "Azure DevOps",
+      "Trello",
+      "Monday.com",
+      "ClickUp",
+      "YouTrack",
+      "GitHub Issues"
+    ],
+    "image": "images/kupro.png"
+  },
+  {
     "name": "One.com",
     "url": "https://one.com",
     "description": "Hjemmeside-hosting",
