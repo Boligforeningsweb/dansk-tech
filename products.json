@@ -1317,6 +1317,17 @@
     ]
   },
   {
+    "name": "Mini Møder",
+    "url": "https://mini-moeder.dk",
+    "description": "Gratis dansk mødested for børnefamilier. Find legekammerater og andre familier i nærområdet ud fra interesser og børnenes alder, deltag i grupper, og planlæg legeaftaler i chatten.",
+    "alternatives": [
+      "Peanut",
+      "Meetup",
+      "Facebook"
+    ],
+    "image": "images/mini-moeder.png"
+  },
+  {
     "name": "deltaplan.dk",
     "url": "https://deltaplan.dk",
     "description": "Vagtplan, Tidsregistrering, HR, Kommunikation, Udtræk til løn mm.",
