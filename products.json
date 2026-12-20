@@ -1816,6 +1816,17 @@
     ]
   },
   {
+    "name": "AIconnect",
+    "url": "https://aiconnect.bot",
+    "description": "En sikker AI-assistent direkte i jeres egen applikation, fagsystem, intranet eller website. AIconnect svarer ud fra godkendt viden, viser sine kilder og hjælper brugeren videre — med jeres regler og rettigheder.",
+    "alternatives": [
+      "Microsoft Copilot Studio",
+      "Dify",
+      "Glean",
+      "LibraChat"
+    ]
+  },
+  {
     "name": "AIWriterCheck.com",
     "url": "https://aiwritercheck.com",
     "description": "AI-tekstdetektor, der vurderer, om en tekst sandsynligvis er skrevet med AI, og viser de sproglige tegn bag vurderingen. Har en humanizer, kører på 10 sprog og sælges som klippekort uden abonnement.",
