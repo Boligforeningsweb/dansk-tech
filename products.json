@@ -1,4 +1,10 @@
 [
+  {
+    "name": "Adbull SEO-tjek",
+    "url": "https://adbull.dk/vaerktoejer/seo-tjek/",
+    "description": "Gratis SEO-tjek på dansk. Tjekker 20 punkter på en side og viser de tre ting, der bør rettes først. Kræver ikke login.",
+    "alternatives": ["SEOptimer", "Seobility"]
+  },
     {
     "name": "Obmondo",
     "url": "https://obmondo.dk",
