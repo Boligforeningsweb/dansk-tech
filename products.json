@@ -2044,7 +2044,7 @@
     "name": "RoadplanPro",
     "url": "https://roadplanpro.dk",
     "description": "Webbaseret program til at tegne og tjekke skilte- og afmærkningsplaner til vejarbejde direkte på kortet. Materialelisten tælles automatisk, og planen kan ses i 3D, eksporteres som PDF og genbruges i ansøgningen om gravetilladelse.",
-    "alternatives": ["RapidPlan", "AutoCAD", "Bluebeam"],
+    "alternatives": ["RapidPlan", "AutoCAD", "Bluebeam", "Microsoft Visio"],
     "image": "images/roadplanpro.webp"
   }
 ]
