@@ -2039,5 +2039,12 @@
     "url": "https://inboxgame.com",
     "description": "Dansk gamification til webshops med Spilshopping: kunden køber direkte i spillet, og «Køb nu» lægger varen i kurven, 1 klik fra webshoppens egen kasse. Et alternativ til Scratcher.io og Playable med lave, faste priser uden binding, og I får spil som StyleSpin bygget til jer plus rådgivning undervejs.",
     "alternatives": ["Scratcher.io", "Playable", "Qualifio", "Claspo", "Winday", "Bricqs"]
+  },
+  {
+    "name": "RoadplanPro",
+    "url": "https://roadplanpro.dk",
+    "description": "Webbaseret program til at tegne og tjekke skilte- og afmærkningsplaner til vejarbejde direkte på kortet. Materialelisten tælles automatisk, og planen kan ses i 3D, eksporteres som PDF og genbruges i ansøgningen om gravetilladelse.",
+    "alternatives": ["RapidPlan"],
+    "image": "images/roadplanpro.webp"
   }
 ]
