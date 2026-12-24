@@ -2046,5 +2046,17 @@
     "description": "Webbaseret program til at tegne og tjekke skilte- og afmærkningsplaner til vejarbejde direkte på kortet. Materialelisten tælles automatisk, og planen kan ses i 3D, eksporteres som PDF og genbruges i ansøgningen om gravetilladelse.",
     "alternatives": ["RapidPlan", "AutoCAD", "Bluebeam", "Microsoft Visio"],
     "image": "images/roadplanpro.webp"
+  },
+  {
+    "name": "Webalert",
+    "url": "https://web-alert.io",
+    "description": "Overvågning og alarmering i ét: holder øje med hjemmesider, API'er, servere og Kubernetes og tilkalder den vagthavende med SMS og opkald. En AI undersøger årsagen til nedbrud og foreslår rettelser, som du godkender.",
+    "alternatives": ["Datadog", "PagerDuty", "Better Stack", "UptimeRobot", "Pingdom", "Opsgenie"]
+  },
+  {
+    "name": "Vortex",
+    "url": "https://usevortex.dev",
+    "description": "Gratis desktop-app til macOS, Linux og Windows, hvor AI-agenter planlægger, skriver og tester kode side om side, og du godkender ændringerne. Brug din egen API-nøgle, dit Claude Code-abonnement eller en lokal model.",
+    "alternatives": ["Cursor", "GitHub Copilot", "Codex", "Windsurf", "Conductor"]
   }
 ]
