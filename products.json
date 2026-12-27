@@ -2057,6 +2057,7 @@
     "name": "Vortex",
     "url": "https://usevortex.dev",
     "description": "Gratis desktop-app til macOS, Linux og Windows, hvor AI-agenter planlægger, skriver og tester kode side om side, og du godkender ændringerne. Brug din egen API-nøgle, dit Claude Code-abonnement eller en lokal model.",
-    "alternatives": ["Cursor", "GitHub Copilot", "Codex", "Windsurf", "Conductor"]
+    "alternatives": ["Cursor", "GitHub Copilot", "Codex", "Windsurf", "Conductor"],
+    "image": "images/vortex.png"
   }
 ]
