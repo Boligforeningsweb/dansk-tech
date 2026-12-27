@@ -2059,5 +2059,11 @@
     "description": "Gratis desktop-app til macOS, Linux og Windows, hvor AI-agenter planlægger, skriver og tester kode side om side, og du godkender ændringerne. Brug din egen API-nøgle, dit Claude Code-abonnement eller en lokal model.",
     "alternatives": ["Cursor", "GitHub Copilot", "Codex", "Windsurf", "Conductor"],
     "image": "images/vortex.png"
+  },
+  {
+    "name": "Frisla",
+    "url": "https://frisla.dk",
+    "description": "Bookingsystem og hjemmeside i ét. Kunderne booker tider og videomøder online og får en påmindelse, og forretningen kan tage betaling, sælge gavekort og sende fakturaer.",
+    "alternatives": ["Calendly", "Acuity Scheduling", "SimplyBook.me", "Fresha"]
   }
 ]
