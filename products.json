@@ -2065,5 +2065,11 @@
     "url": "https://frisla.dk",
     "description": "Bookingsystem og hjemmeside i ét. Kunderne booker tider og videomøder online og får en påmindelse, og forretningen kan tage betaling, sælge gavekort og sende fakturaer.",
     "alternatives": ["Calendly", "Acuity Scheduling", "SimplyBook.me", "Fresha"]
+  },
+  {
+    "name": "bygwebshop.dk",
+    "url": "https://bygwebshop.dk",
+    "description": "Dansk webshopsystem til små butikker. Du beskriver butikken, og AI bygger den første forside. Kort og MobilePay via egen Stripe-konto, og skabeloner til danske handelsbetingelser er med.",
+    "alternatives": ["Shopify", "WooCommerce", "Wix", "Squarespace"]
   }
 ]
