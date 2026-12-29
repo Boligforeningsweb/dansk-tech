@@ -217,15 +217,16 @@
     "image": "images/boardoffice.png"
   },
   {
-    "name": "Boligforeningsweb",
-    "url": "https://boligforeningsweb.dk",
-    "description": "Software til administration af boligforeninger",
+    "name": "Velabo",
+    "url": "https://velabo.com/da/",
+    "description": "Bestyrelser i andelsbolig-, ejer- og grundejerforeninger kan dele referater, sende beskeder og styre bookinger af fælleslokaler i Velabo.",
     "alternatives": [
       "Condo Control",
       "Buildium",
       "DoorLoop",
       "Facebook"
-    ]
+    ],
+    "image": "images/velabo.png"
   },
   {
     "name": "Campaign Builder",

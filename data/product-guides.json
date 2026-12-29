@@ -44,10 +44,10 @@
     "explanation": "BOARD OFFICE samler bestyrelsens mødeadministration og dokumentdeling med værktøjer til governance og samarbejde. Governance handler her om arbejdet med at styre og føre tilsyn med virksomheden; beskrivelsen nævner også AI-integration.",
     "consideration": "Afprøv dokumentadgang og mødeforløb med både bestyrelsesmedlemmer og sekretariat."
   },
-  "https://boligforeningsweb.dk": {
-    "sourceHash": "ecca8f1f08d0992c93da229be104928ffacf70f56c9e705e75028507fc829c70",
-    "explanation": "Boligforeningsweb er software til administration af boligforeninger. Vurder det ud fra foreningens konkrete administrative opgaver, og bed om en gennemgang af de moduler, der skal understøtte dem.",
-    "consideration": "Bed om en gennemgang af de konkrete administrative opgaver, jeres forening skal løse."
+  "https://velabo.com/da/": {
+    "sourceHash": "a379dacbe293143e88574d73a48f0029dbb766e8c4bc70314ff121490444958e",
+    "explanation": "Velabo hed tidligere Boligforeningsweb. Bestyrelsen kan samle referater og beslutninger i et fælles arkiv, så nye bestyrelsesmedlemmer kan finde dem efter generalforsamlingen.",
+    "consideration": "Undersøg, hvem der kan læse bestyrelsens interne referater, og hvordan I ændrer adgangen, når et medlem træder ud."
   },
   "https://www.campaignbuilder.io/": {
     "sourceHash": "76754dc0fd041a39ba5d732f4627386581f1ae39f78e4e649f375e039d94408e",
