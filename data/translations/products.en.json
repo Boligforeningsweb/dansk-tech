@@ -43,9 +43,9 @@
     "description": "A Danish board management platform with meeting administration, secure document sharing, governance and collaboration tools, and AI integration.",
     "sourceHash": "eda303b0b97b048258788f30aa82b87c8276c3af600b6fe7bc57f5cc6265e018"
   },
-  "https://boligforeningsweb.dk": {
-    "description": "Software for managing housing associations.",
-    "sourceHash": "ecca8f1f08d0992c93da229be104928ffacf70f56c9e705e75028507fc829c70"
+  "https://velabo.com/da/": {
+    "description": "Boards of housing cooperatives, condominium associations and homeowners associations use Velabo to share minutes, send notices and manage bookings for shared spaces.",
+    "sourceHash": "a379dacbe293143e88574d73a48f0029dbb766e8c4bc70314ff121490444958e"
   },
   "https://www.campaignbuilder.io/": {
     "description": "An all-in-one platform for building, launching and managing cross-channel campaigns with catalogue ads, HTML5 ads, popups, forms, workflows and SMS marketing.",

@@ -53,11 +53,11 @@
     "explanation": "BOARD OFFICE brings board meeting administration and document sharing together with governance and collaboration tools. Governance here concerns directing and overseeing the company; the description also mentions AI integration.",
     "consideration": "Test document access and meeting workflows with board members and administrative staff."
   },
-  "https://boligforeningsweb.dk": {
-    "sourceHash": "ecca8f1f08d0992c93da229be104928ffacf70f56c9e705e75028507fc829c70",
-    "guideHash": "56fd76403da3415db26c6e4814bf3ad38be2609035403274709ab30e3aecb962",
-    "explanation": "Boligforeningsweb is software for housing association administration. Assess it against your association's specific administrative tasks and request a walkthrough of the modules that support them.",
-    "consideration": "Request a walkthrough of the specific administrative tasks your association needs to handle."
+  "https://velabo.com/da/": {
+    "sourceHash": "a379dacbe293143e88574d73a48f0029dbb766e8c4bc70314ff121490444958e",
+    "guideHash": "d7c98aaaefbd08fcfeac3a73c7e81cfba14b0c13a2a9ce902671cbca624618bf",
+    "explanation": "Velabo brings together Boligforeningsweb and Anyhoa. Boards can keep minutes and decisions in a shared archive so newly elected members can find them after the annual meeting.",
+    "consideration": "Check who can read confidential board minutes and how to change access when a board member steps down."
   },
   "https://www.campaignbuilder.io/": {
     "sourceHash": "76754dc0fd041a39ba5d732f4627386581f1ae39f78e4e649f375e039d94408e",
