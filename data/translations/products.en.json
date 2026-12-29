@@ -196,8 +196,8 @@
     "sourceHash": "cfd3d180ef1a00143cca350ad9dde8b73978831acfd8adc88349c61d7ad01e26"
   },
   "https://pingpuffin.com": {
-    "description": "Uptime monitoring and alerts.",
-    "sourceHash": "7b5c4a7c88583f150360c345ae9dc410a2f1ac7ac5339bd6e41c3f1710b21ca5"
+    "description": "PingPuffin monitors uptime and response times for websites and APIs. It alerts you when a page goes down and when it recovers.",
+    "sourceHash": "48c04856809f5371876bf47255906a780bece2d3cf4eff7ecb25679b5d497167"
   },
   "https://plecto.com": {
     "description": "Performance management and dashboards.",
