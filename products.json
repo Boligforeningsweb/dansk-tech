@@ -647,7 +647,7 @@
   {
     "name": "PingPuffin.com",
     "url": "https://pingpuffin.com",
-    "description": "Uptime monitoring og alerts",
+    "description": "PingPuffin holder øje med oppetid og svartid på hjemmesider og API’er. Du får besked, når en side går ned og kommer tilbage.",
     "alternatives": [
       "Pingdom",
       "UptimeRobot",

@@ -230,9 +230,9 @@
     "consideration": "Afklar, hvilke dele af jeres løsning der måles, og hvordan I opdager ændringer i ydeevnen."
   },
   "https://pingpuffin.com": {
-    "sourceHash": "7b5c4a7c88583f150360c345ae9dc410a2f1ac7ac5339bd6e41c3f1710b21ca5",
-    "explanation": "PingPuffin.com overvåger oppetid og sender alarmer. Oppetid handler om, hvorvidt en tjeneste er tilgængelig, så vurder kontrolhyppighed og hvordan de ansvarlige får besked om et problem.",
-    "consideration": "Afklar kontrolhyppighed, alarmkanaler og hvordan planlagt nedetid håndteres."
+    "sourceHash": "48c04856809f5371876bf47255906a780bece2d3cf4eff7ecb25679b5d497167",
+    "explanation": "En webshop kan have en fungerende forside, selv om loginsiden viser en serverfejl. PingPuffin kan tjekke de to adresser hver for sig og vise, hvornår fejlen opstod, og hvor længe den varede.",
+    "consideration": "Vælg de sider, som kunderne er afhængige af. Med en AI-assistent tilsluttet via MCP kan du spørge, om en fejl er sket på samme tidspunkt flere nætter i træk."
   },
   "https://plecto.com": {
     "sourceHash": "236cb0ba7142eb5e55c174b719e3535bac3c2e2e7db310733fcc91603555105e",
