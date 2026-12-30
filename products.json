@@ -2072,5 +2072,11 @@
     "url": "https://bygwebshop.dk",
     "description": "Dansk webshopsystem til små butikker. Du beskriver butikken, og AI bygger den første forside. Kort og MobilePay via egen Stripe-konto, og skabeloner til danske handelsbetingelser er med.",
     "alternatives": ["Shopify", "WooCommerce", "Wix", "Squarespace"]
+  },
+  {
+    "name": "HTTP Status Checker",
+    "url": "https://httpstatuschecker.com",
+    "description": "Gratis dansk værktøj til masse-tjek af HTTP-statuskoder, 301/302 redirect-kæder, 404-fejl, Cloudflare 5xx-fejl og XML-sitemaps med eksport til Excel og CSV. Kræver intet login og har ingen begrænsning på 100 URL'er.",
+    "alternatives": ["httpstatus.io", "Screaming Frog", "Semrush", "Ahrefs"]
   }
 ]
