@@ -2066,5 +2066,11 @@
     "url": "https://frisla.dk",
     "description": "Bookingsystem og hjemmeside i ét. Kunderne booker tider og videomøder online og får en påmindelse, og forretningen kan tage betaling, sælge gavekort og sende fakturaer.",
     "alternatives": ["Calendly", "Acuity Scheduling", "SimplyBook.me", "Fresha"]
+  },
+  {
+    "name": "HTTP Status Checker",
+    "url": "https://httpstatuschecker.com",
+    "description": "Gratis dansk værktøj til masse-tjek af HTTP-statuskoder, 301/302 redirect-kæder, 404-fejl, Cloudflare 5xx-fejl og XML-sitemaps med eksport til Excel og CSV. Kræver intet login og har ingen begrænsning på 100 URL'er.",
+    "alternatives": ["httpstatus.io", "Screaming Frog", "Semrush", "Ahrefs"]
   }
 ]
