@@ -276,10 +276,10 @@
     "consideration": "Check which parts of your service are measured and how performance changes are detected."
   },
   "https://pingpuffin.com": {
-    "sourceHash": "7b5c4a7c88583f150360c345ae9dc410a2f1ac7ac5339bd6e41c3f1710b21ca5",
-    "guideHash": "4cf3cce00b031b82bc1b35ee40da6157cf6562303cce06ebf13690cb499a292d",
-    "explanation": "PingPuffin.com monitors uptime and sends alerts. Uptime concerns whether a service is available, so assess checking frequency and how the responsible people are notified of problems.",
-    "consideration": "Check monitoring frequency, alert channels and handling of planned downtime."
+    "sourceHash": "48c04856809f5371876bf47255906a780bece2d3cf4eff7ecb25679b5d497167",
+    "guideHash": "1690e7fba9e4f5414bdf77fbb39cedb0af90f43a38123d267f1a528434493889",
+    "explanation": "An online store’s homepage can be up while its sign-in page returns a server error. PingPuffin can check the two URLs separately and show when the error started and how long it lasted.",
+    "consideration": "Choose the pages your customers rely on. With an AI assistant connected via MCP, you can ask whether an outage happened at the same time several nights in a row."
   },
   "https://plecto.com": {
     "sourceHash": "236cb0ba7142eb5e55c174b719e3535bac3c2e2e7db310733fcc91603555105e",
