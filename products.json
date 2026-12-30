@@ -2066,5 +2066,29 @@
     "url": "https://frisla.dk",
     "description": "Bookingsystem og hjemmeside i ét. Kunderne booker tider og videomøder online og får en påmindelse, og forretningen kan tage betaling, sælge gavekort og sende fakturaer.",
     "alternatives": ["Calendly", "Acuity Scheduling", "SimplyBook.me", "Fresha"]
+  },
+  {
+    "name": "Captino",
+    "url": "https://captino.io",
+    "description": "Byg landingssider og salgstragte i en visuel editor uden at skrive kode. Brug dem til at indsamle henvendelser fra en kampagne.",
+    "alternatives": ["ClickFunnels", "Leadpages"]
+  },
+  {
+    "name": "Certware",
+    "url": "https://certware.com",
+    "description": "Saml certifikater for udstyr og leverandører, hold øje med udløbsdatoer, og del dokumentation med kunder og tilsynsførende.",
+    "alternatives": ["SafetyCulture", "MaintainX"]
+  },
+  {
+    "name": "Firmaradar",
+    "url": "https://firmaradar.dk",
+    "description": "Slå danske virksomheder op i CVR, sammenlign regnskaber og få besked via e-mail eller webhook, når en kunde eller leverandør ændrer status.",
+    "alternatives": ["OpenCorporates", "Dun & Bradstreet"]
+  },
+  {
+    "name": "SnipBox",
+    "url": "https://snipbox.app",
+    "description": "Søg i udklipsholderens historik på Mac, se en forhåndsvisning, og saml tekst, kode og billeder i grupper til senere brug.",
+    "alternatives": ["Maccy", "Paste"]
   }
 ]
