@@ -2078,5 +2078,11 @@
     "url": "https://httpstatuschecker.com",
     "description": "Gratis dansk værktøj til masse-tjek af HTTP-statuskoder, 301/302 redirect-kæder, 404-fejl, Cloudflare 5xx-fejl og XML-sitemaps med eksport til Excel og CSV. Kræver intet login og har ingen begrænsning på 100 URL'er.",
     "alternatives": ["httpstatus.io", "Screaming Frog", "Semrush", "Ahrefs"]
+  },
+  {
+    "name": "TryWorkForge QR",
+    "url": "https://tryworkforge.com/qr?lang=da",
+    "description": "Webshops og caféer kan lave QR-koder til fx en produktside, et menukort eller en booking. Koden dannes i browseren og kan hentes som PNG eller udskrives på fire bordkort pr. A4-ark.",
+    "alternatives": ["QRCode Monkey"]
   }
 ]
