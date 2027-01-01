@@ -2084,5 +2084,11 @@
     "url": "https://tryworkforge.com/qr?lang=da",
     "description": "Webshops og caféer kan lave QR-koder til fx en produktside, et menukort eller en booking. Koden dannes i browseren og kan hentes som PNG eller udskrives på fire bordkort pr. A4-ark.",
     "alternatives": ["QRCode Monkey"]
+  },
+  {
+    "name": "Ansat.dk",
+    "url": "https://ansat.dk",
+    "description": "Dansk HR-system, der samler ansættelse og medarbejdere ét sted: jobopslag, ansøgere, kontrakter med digital underskrift, ferie, timer, vagtplan, medarbejdersamtaler, personalehåndbog og APV. Medarbejderne har deres egen side på telefonen.",
+    "alternatives": ["Personio", "BambooHR", "Factorial", "HiBob", "Sympa", "Simployer", "Teamtailor"]
   }
 ]
