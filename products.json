@@ -1,5 +1,11 @@
 [
   {
+    "name": "Bidmio.dk",
+    "url": "https://www.bidmio.dk",
+    "description": "Dansk ERP- og sagsstyringssystem til håndværkere, bygge- og servicefirmaer. Samler tilbud, sager, timeregistrering, kvalitetssikring, fakturering og bogføring i ét system.",
+    "alternatives": ["Jobber", "ServiceTitan", "simPRO", "Tradify", "Procore"]
+  },
+  {
     "name": "Adbull SEO-tjek",
     "url": "https://adbull.dk/vaerktoejer/seo-tjek/",
     "description": "Gratis SEO-tjek på dansk. Tjekker 20 punkter på en side og viser de tre ting, der bør rettes først. Kræver ikke login.",
