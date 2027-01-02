@@ -2090,5 +2090,11 @@
     "url": "https://ansat.dk",
     "description": "Dansk HR-system, der samler ansættelse og medarbejdere ét sted: jobopslag, ansøgere, kontrakter med digital underskrift, ferie, timer, vagtplan, medarbejdersamtaler, personalehåndbog og APV. Medarbejderne har deres egen side på telefonen.",
     "alternatives": ["Personio", "BambooHR", "Factorial", "HiBob", "Sympa", "Simployer", "Teamtailor"]
+  },
+  {
+    "name": "Impersonal.me",
+    "url": "https://www.impersonal.me/da/",
+    "description": "Gratis danskudviklet og cookie-frit SEO-værktøj til upersonlig og geotargetet Google-søgning med UULE-generator. Gør det muligt at tjekke reelle SERP-placeringer i over 50 mio. byer og på 32 sprog med pws=0, verbatim, filter=0, udm=14 (uden AI) og landefiltre uden VPN eller konto.",
+    "alternatives": ["BrightLocal", "I Search From", "Valentin.app", "Semrush", "Ahrefs"]
   }
 ]
